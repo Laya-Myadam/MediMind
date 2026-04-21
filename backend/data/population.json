@@ -1,0 +1,178 @@
+{
+  "months": [
+    "2025-04",
+    "2025-05",
+    "2025-06",
+    "2025-07",
+    "2025-08",
+    "2025-09",
+    "2025-10",
+    "2025-11",
+    "2025-12",
+    "2026-01",
+    "2026-02",
+    "2026-03"
+  ],
+  "diseases": {
+    "Hypertension": {
+      "monthly_cases": [
+        23,
+        61,
+        52,
+        78,
+        36,
+        45,
+        40,
+        18,
+        57,
+        56,
+        81,
+        74
+      ],
+      "total_cases": 621,
+      "avg_age": 62.1,
+      "mortality_rate": 0.142,
+      "readmission_rate": 0.111
+    },
+    "Type 2 Diabetes": {
+      "monthly_cases": [
+        43,
+        33,
+        42,
+        2,
+        40,
+        27,
+        36,
+        18,
+        46,
+        20,
+        13,
+        84
+      ],
+      "total_cases": 404,
+      "avg_age": 54.2,
+      "mortality_rate": 0.022,
+      "readmission_rate": 0.092
+    },
+    "Pneumonia": {
+      "monthly_cases": [
+        25,
+        37,
+        12,
+        68,
+        45,
+        48,
+        41,
+        48,
+        32,
+        52,
+        37,
+        57
+      ],
+      "total_cases": 502,
+      "avg_age": 27.1,
+      "mortality_rate": 0.096,
+      "readmission_rate": 0.235
+    },
+    "Fracture": {
+      "monthly_cases": [
+        61,
+        75,
+        33,
+        42,
+        44,
+        36,
+        24,
+        30,
+        29,
+        35,
+        73,
+        17
+      ],
+      "total_cases": 499,
+      "avg_age": 74.6,
+      "mortality_rate": 0.067,
+      "readmission_rate": 0.096
+    },
+    "COVID-19": {
+      "monthly_cases": [
+        59,
+        64,
+        25,
+        87,
+        60,
+        34,
+        49,
+        18,
+        79,
+        57,
+        44,
+        70
+      ],
+      "total_cases": 646,
+      "avg_age": 27.1,
+      "mortality_rate": 0.073,
+      "readmission_rate": 0.15
+    },
+    "Appendicitis": {
+      "monthly_cases": [
+        21,
+        59,
+        18,
+        52,
+        23,
+        59,
+        31,
+        40,
+        48,
+        30,
+        15,
+        82
+      ],
+      "total_cases": 478,
+      "avg_age": 55.3,
+      "mortality_rate": 0.059,
+      "readmission_rate": 0.204
+    },
+    "Myocardial Infarction": {
+      "monthly_cases": [
+        68,
+        53,
+        23,
+        63,
+        50,
+        32,
+        37,
+        28,
+        77,
+        80,
+        15,
+        36
+      ],
+      "total_cases": 562,
+      "avg_age": 39.3,
+      "mortality_rate": 0.062,
+      "readmission_rate": 0.281
+    },
+    "Stroke": {
+      "monthly_cases": [
+        44,
+        76,
+        17,
+        49,
+        37,
+        33,
+        9,
+        44,
+        24,
+        73,
+        48,
+        32
+      ],
+      "total_cases": 486,
+      "avg_age": 36.8,
+      "mortality_rate": 0.094,
+      "readmission_rate": 0.198
+    }
+  }
+}

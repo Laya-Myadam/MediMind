@@ -1,0 +1,6187 @@
+[
+  {
+    "id": "3e88c51e-3c3b-4bb2-bf9b-da9095dd2eae",
+    "patient_id": "P0183",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 43817.2,
+    "insurance_covered": 29950.45,
+    "patient_due": 13866.75,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0060-gl28"
+  },
+  {
+    "id": "75840918-5da8-44c5-8c81-08a18a40f7f6",
+    "patient_id": "P0138",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 26233.82,
+    "insurance_covered": 11063.62,
+    "patient_due": 15170.2,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6250-yM48"
+  },
+  {
+    "id": "3de2a649-2dfb-43db-b5cd-9ab156d7674d",
+    "patient_id": "P0487",
+    "invoice_date": "2026-03-31",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Lab Tests",
+      "Physiotherapy"
+    ],
+    "total_amount": 48015.12,
+    "insurance_covered": 41332.18,
+    "patient_due": 6682.94,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7320-QD87"
+  },
+  {
+    "id": "47f5260e-cff5-461e-9a82-d2404d5b2015",
+    "patient_id": "P0218",
+    "invoice_date": "2026-04-16",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 35386.16,
+    "insurance_covered": 24208.84,
+    "patient_due": 11177.32,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2937-cP39"
+  },
+  {
+    "id": "2bf11e87-ce40-4123-ac97-e76c0b7f3312",
+    "patient_id": "P0019",
+    "invoice_date": "2026-04-11",
+    "services": [
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 45005.1,
+    "insurance_covered": 39058.93,
+    "patient_due": 5946.17,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3415-Vx85"
+  },
+  {
+    "id": "883f4c23-b2a9-4ee1-87f6-1962b2172af8",
+    "patient_id": "P0477",
+    "invoice_date": "2026-04-16",
+    "services": [
+      "Imaging",
+      "Medication",
+      "Consultation"
+    ],
+    "total_amount": 4572.6,
+    "insurance_covered": 4104.39,
+    "patient_due": 468.21,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6409-mU03"
+  },
+  {
+    "id": "c825754c-e1d6-48d1-8d2e-c07e9f025e47",
+    "patient_id": "P0237",
+    "invoice_date": "2026-01-28",
+    "services": [
+      "Medication",
+      "ICU Stay",
+      "Lab Tests",
+      "Surgery"
+    ],
+    "total_amount": 35299.6,
+    "insurance_covered": 18831.29,
+    "patient_due": 16468.31,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1591-JK33"
+  },
+  {
+    "id": "c60a7b1c-c2b2-4c6e-829b-38eb01822497",
+    "patient_id": "P0442",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Medication",
+      "Imaging",
+      "Emergency Care",
+      "Consultation"
+    ],
+    "total_amount": 20951.77,
+    "insurance_covered": 6343.17,
+    "patient_due": 14608.6,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4889-mD15"
+  },
+  {
+    "id": "adc3829f-787c-4977-a3fb-7be1cbe2a575",
+    "patient_id": "P0201",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "Physiotherapy",
+      "Imaging",
+      "ICU Stay",
+      "Lab Tests"
+    ],
+    "total_amount": 40308.41,
+    "insurance_covered": 23741.31,
+    "patient_due": 16567.1,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-4946-eS09"
+  },
+  {
+    "id": "7df4e934-aa7c-44f3-b311-80a6d485ab4d",
+    "patient_id": "P0266",
+    "invoice_date": "2026-02-14",
+    "services": [
+      "ICU Stay",
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 10434.91,
+    "insurance_covered": 5727.93,
+    "patient_due": 4706.98,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3268-wT54"
+  },
+  {
+    "id": "5fc094f4-2668-4c94-8c84-e39f128522be",
+    "patient_id": "P0189",
+    "invoice_date": "2026-03-14",
+    "services": [
+      "ICU Stay",
+      "Surgery",
+      "Emergency Care"
+    ],
+    "total_amount": 7487.72,
+    "insurance_covered": 3348.41,
+    "patient_due": 4139.31,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1292-DA00"
+  },
+  {
+    "id": "0fd507ff-ef28-4fe3-930b-fdb123bd68f8",
+    "patient_id": "P0128",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 29381.15,
+    "insurance_covered": 16809.42,
+    "patient_due": 12571.73,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9055-lh93"
+  },
+  {
+    "id": "f8a1a885-8bf5-409d-93b0-f9e92ee3062b",
+    "patient_id": "P0495",
+    "invoice_date": "2026-04-04",
+    "services": [
+      "Physiotherapy",
+      "Surgery",
+      "Consultation"
+    ],
+    "total_amount": 7690.48,
+    "insurance_covered": 661.68,
+    "patient_due": 7028.8,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2954-Er62"
+  },
+  {
+    "id": "46ccf60d-9fb4-42de-b639-4380756c1619",
+    "patient_id": "P0022",
+    "invoice_date": "2026-02-11",
+    "services": [
+      "Consultation",
+      "ICU Stay",
+      "Surgery"
+    ],
+    "total_amount": 13306.05,
+    "insurance_covered": 7269.45,
+    "patient_due": 6036.6,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9714-oI21"
+  },
+  {
+    "id": "e5544cd0-992f-4fb9-8154-488913404c8f",
+    "patient_id": "P0192",
+    "invoice_date": "2026-02-21",
+    "services": [
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 46618.3,
+    "insurance_covered": 32689.27,
+    "patient_due": 13929.03,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9189-Pc88"
+  },
+  {
+    "id": "1a965ced-6231-4e45-bf43-bf5831cc6b6f",
+    "patient_id": "P0014",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 37412.67,
+    "insurance_covered": 11119.39,
+    "patient_due": 26293.28,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1681-LD49"
+  },
+  {
+    "id": "482f08e9-fc0b-41b4-a1a4-71a288de00ac",
+    "patient_id": "P0070",
+    "invoice_date": "2026-03-05",
+    "services": [
+      "Physiotherapy",
+      "Surgery",
+      "Medication"
+    ],
+    "total_amount": 6029.52,
+    "insurance_covered": 4840.17,
+    "patient_due": 1189.35,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1445-xz98"
+  },
+  {
+    "id": "da390af2-4334-4587-a119-9940e1cf53a2",
+    "patient_id": "P0129",
+    "invoice_date": "2026-03-13",
+    "services": [
+      "Surgery",
+      "Lab Tests",
+      "ICU Stay"
+    ],
+    "total_amount": 25292.25,
+    "insurance_covered": 2287.93,
+    "patient_due": 23004.32,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5214-cq91"
+  },
+  {
+    "id": "6ee8bac2-8d66-4432-af4a-10ab7b7f399f",
+    "patient_id": "P0296",
+    "invoice_date": "2026-01-23",
+    "services": [
+      "Physiotherapy",
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 26980.95,
+    "insurance_covered": 16400.89,
+    "patient_due": 10580.06,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5748-PS84"
+  },
+  {
+    "id": "08888fba-604a-4f10-9c4b-29fdfc61dafb",
+    "patient_id": "P0500",
+    "invoice_date": "2026-01-25",
+    "services": [
+      "Consultation",
+      "ICU Stay",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 16335.05,
+    "insurance_covered": 135.97,
+    "patient_due": 16199.08,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4082-WW43"
+  },
+  {
+    "id": "7db6f89c-a8b7-4283-8ba6-0cb523048afa",
+    "patient_id": "P0463",
+    "invoice_date": "2026-02-05",
+    "services": [
+      "Lab Tests",
+      "Physiotherapy",
+      "ICU Stay",
+      "Imaging"
+    ],
+    "total_amount": 31269.54,
+    "insurance_covered": 1128.39,
+    "patient_due": 30141.15,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-5528-ZX48"
+  },
+  {
+    "id": "57abe58d-1f7b-4173-ade8-d8d60536104e",
+    "patient_id": "P0261",
+    "invoice_date": "2026-03-18",
+    "services": [
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 21923.27,
+    "insurance_covered": 16273.59,
+    "patient_due": 5649.68,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5298-Ad18"
+  },
+  {
+    "id": "f91ac99c-40fe-427a-8da9-db839a1364c8",
+    "patient_id": "P0370",
+    "invoice_date": "2026-01-20",
+    "services": [
+      "Physiotherapy",
+      "Consultation"
+    ],
+    "total_amount": 49942.96,
+    "insurance_covered": 16644.62,
+    "patient_due": 33298.34,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5373-Zf01"
+  },
+  {
+    "id": "d6093e85-15f4-484c-9709-8103daa42682",
+    "patient_id": "P0294",
+    "invoice_date": "2026-01-25",
+    "services": [
+      "ICU Stay",
+      "Imaging"
+    ],
+    "total_amount": 1496.28,
+    "insurance_covered": 663.77,
+    "patient_due": 832.51,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0441-aT03"
+  },
+  {
+    "id": "cffbe5f3-9192-44c1-8a0b-2ad6bddf7018",
+    "patient_id": "P0402",
+    "invoice_date": "2026-02-05",
+    "services": [
+      "Physiotherapy",
+      "Medication"
+    ],
+    "total_amount": 14175.63,
+    "insurance_covered": 11390.08,
+    "patient_due": 2785.55,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6406-wX26"
+  },
+  {
+    "id": "04e94bc7-6c09-47f1-9cac-9579b8fbe42b",
+    "patient_id": "P0048",
+    "invoice_date": "2026-03-08",
+    "services": [
+      "Consultation",
+      "Lab Tests",
+      "ICU Stay"
+    ],
+    "total_amount": 35719.41,
+    "insurance_covered": 12997.97,
+    "patient_due": 22721.44,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7177-Bg43"
+  },
+  {
+    "id": "0cc19b9f-4016-4d08-872f-10c193780dd7",
+    "patient_id": "P0476",
+    "invoice_date": "2026-04-11",
+    "services": [
+      "Emergency Care",
+      "Medication"
+    ],
+    "total_amount": 38220.4,
+    "insurance_covered": 11736.92,
+    "patient_due": 26483.48,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0531-Ca13"
+  },
+  {
+    "id": "e2af4a6f-2dd5-4053-9978-e14213c1076b",
+    "patient_id": "P0143",
+    "invoice_date": "2026-03-23",
+    "services": [
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 26327.3,
+    "insurance_covered": 21865.0,
+    "patient_due": 4462.3,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3480-XN81"
+  },
+  {
+    "id": "29d66128-ebc1-4072-93fd-4dcfe6603f7c",
+    "patient_id": "P0220",
+    "invoice_date": "2026-04-02",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 10407.78,
+    "insurance_covered": 2932.41,
+    "patient_due": 7475.37,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5188-ws27"
+  },
+  {
+    "id": "611f8b5b-74aa-40c9-a26e-f7e3a7583f60",
+    "patient_id": "P0327",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 44336.87,
+    "insurance_covered": 18430.42,
+    "patient_due": 25906.45,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5050-HT85"
+  },
+  {
+    "id": "aa841458-d589-4054-b168-c62b7b891d84",
+    "patient_id": "P0112",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Physiotherapy",
+      "Medication",
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 16235.5,
+    "insurance_covered": 545.01,
+    "patient_due": 15690.49,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9163-pf07"
+  },
+  {
+    "id": "a7d3abb3-ca12-44a9-9cfc-0a7635d66d53",
+    "patient_id": "P0125",
+    "invoice_date": "2026-03-20",
+    "services": [
+      "Lab Tests",
+      "Consultation",
+      "Emergency Care"
+    ],
+    "total_amount": 21238.18,
+    "insurance_covered": 9568.67,
+    "patient_due": 11669.51,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7831-lV56"
+  },
+  {
+    "id": "f8e998e4-3451-48a6-a8e7-b55623b28b99",
+    "patient_id": "P0030",
+    "invoice_date": "2026-01-19",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 20613.48,
+    "insurance_covered": 5147.46,
+    "patient_due": 15466.02,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6108-oA79"
+  },
+  {
+    "id": "82f1b202-ecb7-48a5-8aa8-ac494edf0086",
+    "patient_id": "P0015",
+    "invoice_date": "2026-03-15",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 18771.94,
+    "insurance_covered": 10853.94,
+    "patient_due": 7918.0,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9392-ah40"
+  },
+  {
+    "id": "79586d67-f9ea-40c1-a5d2-ffcbbf7e25ac",
+    "patient_id": "P0011",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 44618.35,
+    "insurance_covered": 26088.72,
+    "patient_due": 18529.63,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-5784-sh59"
+  },
+  {
+    "id": "3af69bb3-be14-4cd4-a233-9f314a7290ab",
+    "patient_id": "P0108",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 32485.04,
+    "insurance_covered": 23882.59,
+    "patient_due": 8602.45,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9263-NC28"
+  },
+  {
+    "id": "2163cc97-bd90-4a01-96b2-93ee7d5f062c",
+    "patient_id": "P0097",
+    "invoice_date": "2026-03-19",
+    "services": [
+      "Surgery",
+      "Medication"
+    ],
+    "total_amount": 8674.57,
+    "insurance_covered": 2350.7,
+    "patient_due": 6323.87,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5595-cj43"
+  },
+  {
+    "id": "3933428a-fc80-4845-8546-ecede17bc0c6",
+    "patient_id": "P0493",
+    "invoice_date": "2026-01-25",
+    "services": [
+      "Lab Tests",
+      "Imaging",
+      "Medication"
+    ],
+    "total_amount": 3004.25,
+    "insurance_covered": 945.36,
+    "patient_due": 2058.89,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3836-bn71"
+  },
+  {
+    "id": "f60ca469-90bf-44b1-9916-34f8f7c79554",
+    "patient_id": "P0035",
+    "invoice_date": "2026-03-23",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 49941.78,
+    "insurance_covered": 14801.8,
+    "patient_due": 35139.98,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5617-Ry19"
+  },
+  {
+    "id": "5f5a99b0-84f2-49c2-a721-8299956eea72",
+    "patient_id": "P0289",
+    "invoice_date": "2026-04-09",
+    "services": [
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 43058.76,
+    "insurance_covered": 3324.13,
+    "patient_due": 39734.63,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-0337-UF14"
+  },
+  {
+    "id": "3f83ccfe-9939-4c72-8506-798457fc062f",
+    "patient_id": "P0413",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 23255.76,
+    "insurance_covered": 7356.18,
+    "patient_due": 15899.58,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9418-yN56"
+  },
+  {
+    "id": "a075154e-3e8d-44e4-90bb-2325efc1bc26",
+    "patient_id": "P0375",
+    "invoice_date": "2026-03-17",
+    "services": [
+      "Surgery",
+      "Lab Tests",
+      "Physiotherapy",
+      "Medication"
+    ],
+    "total_amount": 10478.35,
+    "insurance_covered": 3512.93,
+    "patient_due": 6965.42,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-2897-Rm90"
+  },
+  {
+    "id": "bd976394-5288-48c6-b9bc-5d8c18be9de5",
+    "patient_id": "P0186",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 32738.27,
+    "insurance_covered": 14446.65,
+    "patient_due": 18291.62,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-1623-LD09"
+  },
+  {
+    "id": "c121a625-2acb-4df7-a6c3-ec90364d03d7",
+    "patient_id": "P0155",
+    "invoice_date": "2026-02-26",
+    "services": [
+      "Physiotherapy",
+      "Surgery"
+    ],
+    "total_amount": 42294.53,
+    "insurance_covered": 34446.86,
+    "patient_due": 7847.67,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7288-wO71"
+  },
+  {
+    "id": "7c435d5e-e511-48af-87c2-0483c5f4953c",
+    "patient_id": "P0363",
+    "invoice_date": "2026-02-11",
+    "services": [
+      "Imaging",
+      "Consultation",
+      "Medication",
+      "ICU Stay"
+    ],
+    "total_amount": 24353.7,
+    "insurance_covered": 21517.8,
+    "patient_due": 2835.9,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-3481-tn30"
+  },
+  {
+    "id": "caf01afb-ebed-4bad-80ca-648f69961be3",
+    "patient_id": "P0400",
+    "invoice_date": "2026-03-30",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 4065.03,
+    "insurance_covered": 1010.99,
+    "patient_due": 3054.04,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-4522-xh08"
+  },
+  {
+    "id": "a08787ef-ea9d-4cee-93af-39d73b94b6c8",
+    "patient_id": "P0388",
+    "invoice_date": "2026-02-06",
+    "services": [
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 21127.21,
+    "insurance_covered": 11079.77,
+    "patient_due": 10047.44,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0470-HF84"
+  },
+  {
+    "id": "5fea326d-7cbb-44ae-a5f9-b5d475562ecf",
+    "patient_id": "P0431",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 27523.52,
+    "insurance_covered": 14069.45,
+    "patient_due": 13454.07,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1227-bz89"
+  },
+  {
+    "id": "c68be21c-357d-4197-a9fa-909def5dc572",
+    "patient_id": "P0408",
+    "invoice_date": "2026-02-01",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Medication"
+    ],
+    "total_amount": 44864.41,
+    "insurance_covered": 11207.52,
+    "patient_due": 33656.89,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-6490-JZ72"
+  },
+  {
+    "id": "dc1d3ace-1963-47f9-b028-ff0e6c9b976e",
+    "patient_id": "P0033",
+    "invoice_date": "2026-03-11",
+    "services": [
+      "ICU Stay",
+      "Medication",
+      "Physiotherapy"
+    ],
+    "total_amount": 40934.26,
+    "insurance_covered": 20557.21,
+    "patient_due": 20377.05,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3057-gt31"
+  },
+  {
+    "id": "134e0ed7-3144-4561-9de1-ac68e3175627",
+    "patient_id": "P0443",
+    "invoice_date": "2026-03-31",
+    "services": [
+      "Emergency Care",
+      "ICU Stay",
+      "Physiotherapy",
+      "Surgery"
+    ],
+    "total_amount": 24779.28,
+    "insurance_covered": 6677.32,
+    "patient_due": 18101.96,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-8247-ld72"
+  },
+  {
+    "id": "bb5e2a62-4e5b-493f-9adb-f811eef94a01",
+    "patient_id": "P0345",
+    "invoice_date": "2026-02-17",
+    "services": [
+      "Consultation",
+      "Surgery",
+      "ICU Stay",
+      "Emergency Care"
+    ],
+    "total_amount": 15551.41,
+    "insurance_covered": 5437.27,
+    "patient_due": 10114.14,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-3316-Su92"
+  },
+  {
+    "id": "189c8b94-623b-49b8-bfe0-6b4dae065721",
+    "patient_id": "P0462",
+    "invoice_date": "2026-04-06",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Lab Tests"
+    ],
+    "total_amount": 38293.77,
+    "insurance_covered": 16430.31,
+    "patient_due": 21863.46,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9106-qv28"
+  },
+  {
+    "id": "5ec95186-7025-4f5e-acfc-7ef69725f2eb",
+    "patient_id": "P0137",
+    "invoice_date": "2026-01-22",
+    "services": [
+      "Medication",
+      "Physiotherapy",
+      "ICU Stay",
+      "Surgery"
+    ],
+    "total_amount": 8114.77,
+    "insurance_covered": 5549.5,
+    "patient_due": 2565.27,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5903-tb14"
+  },
+  {
+    "id": "61753eb3-c490-48f9-aded-7adf5a41b88d",
+    "patient_id": "P0246",
+    "invoice_date": "2026-03-25",
+    "services": [
+      "Consultation",
+      "Imaging",
+      "Surgery",
+      "ICU Stay"
+    ],
+    "total_amount": 33337.31,
+    "insurance_covered": 28480.56,
+    "patient_due": 4856.75,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1052-AJ49"
+  },
+  {
+    "id": "4bf87508-c1f1-4658-a9ca-76cc671ec922",
+    "patient_id": "P0437",
+    "invoice_date": "2026-02-02",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 26706.0,
+    "insurance_covered": 15729.3,
+    "patient_due": 10976.7,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1737-Ee34"
+  },
+  {
+    "id": "ed36574c-4208-444d-85d9-142faf454194",
+    "patient_id": "P0165",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Medication",
+      "Physiotherapy",
+      "Lab Tests",
+      "Surgery"
+    ],
+    "total_amount": 24226.85,
+    "insurance_covered": 14843.84,
+    "patient_due": 9383.01,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-8016-qv70"
+  },
+  {
+    "id": "be1b3086-ea27-4fdc-a523-ec682c8b0627",
+    "patient_id": "P0037",
+    "invoice_date": "2026-03-24",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 22087.79,
+    "insurance_covered": 2740.45,
+    "patient_due": 19347.34,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-0748-BS24"
+  },
+  {
+    "id": "fb6f1e64-728f-4259-a268-2a1b03af0c56",
+    "patient_id": "P0304",
+    "invoice_date": "2026-03-31",
+    "services": [
+      "Emergency Care",
+      "Medication",
+      "Imaging"
+    ],
+    "total_amount": 49340.82,
+    "insurance_covered": 31989.0,
+    "patient_due": 17351.82,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5867-Gm26"
+  },
+  {
+    "id": "b6df7143-2e34-467a-add4-bd58e1ab9cc8",
+    "patient_id": "P0173",
+    "invoice_date": "2026-04-08",
+    "services": [
+      "Consultation",
+      "Emergency Care"
+    ],
+    "total_amount": 30626.98,
+    "insurance_covered": 13270.02,
+    "patient_due": 17356.96,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7504-ml81"
+  },
+  {
+    "id": "cf6c8b97-8a69-4ba8-ba73-ea3824a9b5fc",
+    "patient_id": "P0018",
+    "invoice_date": "2026-04-14",
+    "services": [
+      "Physiotherapy",
+      "Consultation",
+      "Surgery"
+    ],
+    "total_amount": 35715.74,
+    "insurance_covered": 4075.07,
+    "patient_due": 31640.67,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1924-Kz29"
+  },
+  {
+    "id": "99e1d3c1-c6ba-41b7-873b-7138941e58cc",
+    "patient_id": "P0455",
+    "invoice_date": "2026-01-23",
+    "services": [
+      "Consultation",
+      "Imaging"
+    ],
+    "total_amount": 16642.61,
+    "insurance_covered": 1867.79,
+    "patient_due": 14774.82,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7017-xN76"
+  },
+  {
+    "id": "6fd23b3e-1e70-4507-98b2-9f08277e79d0",
+    "patient_id": "P0046",
+    "invoice_date": "2026-03-15",
+    "services": [
+      "Surgery",
+      "ICU Stay",
+      "Physiotherapy",
+      "Emergency Care"
+    ],
+    "total_amount": 6738.24,
+    "insurance_covered": 129.46,
+    "patient_due": 6608.78,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6091-Yd63"
+  },
+  {
+    "id": "ef3372d6-6887-43f2-85bf-76723cf7ead2",
+    "patient_id": "P0231",
+    "invoice_date": "2026-04-18",
+    "services": [
+      "Imaging",
+      "Lab Tests",
+      "ICU Stay"
+    ],
+    "total_amount": 37916.72,
+    "insurance_covered": 7756.92,
+    "patient_due": 30159.8,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4937-Gh26"
+  },
+  {
+    "id": "9a0a3520-ff04-4dc9-978c-07f2de69b158",
+    "patient_id": "P0328",
+    "invoice_date": "2026-01-25",
+    "services": [
+      "Lab Tests",
+      "Physiotherapy",
+      "ICU Stay",
+      "Surgery"
+    ],
+    "total_amount": 41684.38,
+    "insurance_covered": 33930.71,
+    "patient_due": 7753.67,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2664-zf21"
+  },
+  {
+    "id": "b7e286d3-b763-46af-9057-13062e6c4fd1",
+    "patient_id": "P0305",
+    "invoice_date": "2026-04-10",
+    "services": [
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 8844.02,
+    "insurance_covered": 5642.29,
+    "patient_due": 3201.73,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4411-CM79"
+  },
+  {
+    "id": "dfb6660e-8640-48cc-838f-87a4c0fde7d9",
+    "patient_id": "P0217",
+    "invoice_date": "2026-01-20",
+    "services": [
+      "Physiotherapy",
+      "ICU Stay"
+    ],
+    "total_amount": 23285.13,
+    "insurance_covered": 19258.32,
+    "patient_due": 4026.81,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9309-xS74"
+  },
+  {
+    "id": "acde1a8b-158d-4fe7-affc-0fbe84040899",
+    "patient_id": "P0060",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "Lab Tests",
+      "Surgery",
+      "Medication"
+    ],
+    "total_amount": 24478.65,
+    "insurance_covered": 8346.89,
+    "patient_due": 16131.76,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-8046-Sv23"
+  },
+  {
+    "id": "5d3013b1-8a16-4c9c-a45e-70d30de8296f",
+    "patient_id": "P0316",
+    "invoice_date": "2026-04-06",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 15080.97,
+    "insurance_covered": 12264.74,
+    "patient_due": 2816.23,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6894-qc65"
+  },
+  {
+    "id": "d61938b9-223a-43e8-bc55-9119c9eb8f60",
+    "patient_id": "P0020",
+    "invoice_date": "2026-02-24",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 11695.88,
+    "insurance_covered": 8712.77,
+    "patient_due": 2983.11,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5634-DU14"
+  },
+  {
+    "id": "dae5f2ff-836d-4bdd-acd0-8e36b9d212ff",
+    "patient_id": "P0461",
+    "invoice_date": "2026-01-27",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 10112.28,
+    "insurance_covered": 5855.59,
+    "patient_due": 4256.69,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3029-Zs87"
+  },
+  {
+    "id": "ace0d1e0-bcd7-46c6-bae1-75735d19e8e1",
+    "patient_id": "P0132",
+    "invoice_date": "2026-02-03",
+    "services": [
+      "Surgery",
+      "Medication"
+    ],
+    "total_amount": 22827.75,
+    "insurance_covered": 2149.18,
+    "patient_due": 20678.57,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8392-DJ33"
+  },
+  {
+    "id": "4ac62d68-601f-4f76-900c-c15098ce5a7e",
+    "patient_id": "P0090",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "Surgery",
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 6733.68,
+    "insurance_covered": 1706.03,
+    "patient_due": 5027.65,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1943-aM15"
+  },
+  {
+    "id": "dd572da5-7842-47f2-a08a-daf3364acce7",
+    "patient_id": "P0440",
+    "invoice_date": "2026-03-14",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 38449.26,
+    "insurance_covered": 25224.48,
+    "patient_due": 13224.78,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0064-vz05"
+  },
+  {
+    "id": "30f92650-e5e1-49f9-88a4-907f8d3088de",
+    "patient_id": "P0334",
+    "invoice_date": "2026-04-10",
+    "services": [
+      "Surgery",
+      "Lab Tests"
+    ],
+    "total_amount": 10653.45,
+    "insurance_covered": 4565.88,
+    "patient_due": 6087.57,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9132-dg98"
+  },
+  {
+    "id": "1565db14-51af-4201-9ebc-f2d57b73ff86",
+    "patient_id": "P0303",
+    "invoice_date": "2026-03-20",
+    "services": [
+      "Lab Tests",
+      "Medication",
+      "Physiotherapy",
+      "Imaging"
+    ],
+    "total_amount": 5300.85,
+    "insurance_covered": 3415.61,
+    "patient_due": 1885.24,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-5629-pa69"
+  },
+  {
+    "id": "8f02e6b8-ee4c-4d0c-a2cd-a62bce043200",
+    "patient_id": "P0426",
+    "invoice_date": "2026-04-04",
+    "services": [
+      "ICU Stay",
+      "Emergency Care",
+      "Physiotherapy"
+    ],
+    "total_amount": 39768.45,
+    "insurance_covered": 31980.23,
+    "patient_due": 7788.22,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9752-Wa04"
+  },
+  {
+    "id": "37fa8edf-4017-42c1-87c9-738753753009",
+    "patient_id": "P0083",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "Surgery",
+      "Consultation",
+      "Imaging"
+    ],
+    "total_amount": 44344.43,
+    "insurance_covered": 13485.28,
+    "patient_due": 30859.15,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7634-OR91"
+  },
+  {
+    "id": "f8a39dea-6d28-479b-b209-7d2eb95ea523",
+    "patient_id": "P0229",
+    "invoice_date": "2026-04-05",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 13099.42,
+    "insurance_covered": 10570.32,
+    "patient_due": 2529.1,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4704-jv49"
+  },
+  {
+    "id": "58f9c379-3894-459a-8d7b-2106c802d2bc",
+    "patient_id": "P0182",
+    "invoice_date": "2026-03-18",
+    "services": [
+      "ICU Stay",
+      "Emergency Care",
+      "Imaging"
+    ],
+    "total_amount": 7727.35,
+    "insurance_covered": 412.72,
+    "patient_due": 7314.63,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2167-fB27"
+  },
+  {
+    "id": "fbe86f85-ad6b-4475-a81f-a861ea43ad8d",
+    "patient_id": "P0117",
+    "invoice_date": "2026-02-04",
+    "services": [
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 16055.03,
+    "insurance_covered": 10985.98,
+    "patient_due": 5069.05,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-2136-Pa88"
+  },
+  {
+    "id": "103882ad-c342-4691-b716-afe0828c6cb0",
+    "patient_id": "P0073",
+    "invoice_date": "2026-03-29",
+    "services": [
+      "Consultation",
+      "Imaging",
+      "Physiotherapy"
+    ],
+    "total_amount": 34862.89,
+    "insurance_covered": 30970.44,
+    "patient_due": 3892.45,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8742-WU41"
+  },
+  {
+    "id": "45d20a44-8491-4790-96dc-2631f6f6c790",
+    "patient_id": "P0494",
+    "invoice_date": "2026-03-12",
+    "services": [
+      "Consultation",
+      "Emergency Care",
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 18296.91,
+    "insurance_covered": 4542.44,
+    "patient_due": 13754.47,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4864-pF35"
+  },
+  {
+    "id": "4c3744a3-037c-455c-83a9-6533faa34a23",
+    "patient_id": "P0180",
+    "invoice_date": "2026-01-26",
+    "services": [
+      "Lab Tests",
+      "Physiotherapy",
+      "Medication"
+    ],
+    "total_amount": 19221.28,
+    "insurance_covered": 13532.37,
+    "patient_due": 5688.91,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9863-AI27"
+  },
+  {
+    "id": "c0487c11-8bb1-4a03-8cf1-ecc3194cf570",
+    "patient_id": "P0433",
+    "invoice_date": "2026-02-01",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 11107.85,
+    "insurance_covered": 9474.7,
+    "patient_due": 1633.15,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5521-eC89"
+  },
+  {
+    "id": "7751f9c6-8c12-4d0a-8cff-edc341c70526",
+    "patient_id": "P0096",
+    "invoice_date": "2026-02-21",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 25871.19,
+    "insurance_covered": 18234.8,
+    "patient_due": 7636.39,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5558-Wp38"
+  },
+  {
+    "id": "18f67750-cd51-400c-ab7b-b0926371fa94",
+    "patient_id": "P0016",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Medication",
+      "Lab Tests",
+      "Imaging",
+      "Consultation"
+    ],
+    "total_amount": 41449.46,
+    "insurance_covered": 17861.97,
+    "patient_due": 23587.49,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9795-EJ26"
+  },
+  {
+    "id": "c70be03f-8f24-4d29-a233-bb14b437ef14",
+    "patient_id": "P0054",
+    "invoice_date": "2026-02-12",
+    "services": [
+      "Imaging",
+      "Consultation"
+    ],
+    "total_amount": 37197.88,
+    "insurance_covered": 12209.27,
+    "patient_due": 24988.61,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9836-ob85"
+  },
+  {
+    "id": "c54edbd2-1b19-4fe8-b216-6812718d76d4",
+    "patient_id": "P0041",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Surgery",
+      "Medication",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 40640.94,
+    "insurance_covered": 30135.77,
+    "patient_due": 10505.17,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0838-HR15"
+  },
+  {
+    "id": "3f10bb97-d85c-4a1e-be60-41aa9cab2e74",
+    "patient_id": "P0050",
+    "invoice_date": "2026-04-09",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 28527.19,
+    "insurance_covered": 5600.83,
+    "patient_due": 22926.36,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8801-Jx80"
+  },
+  {
+    "id": "e69ad3d9-deef-49be-a428-6d213dfcca02",
+    "patient_id": "P0491",
+    "invoice_date": "2026-04-16",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 48526.05,
+    "insurance_covered": 41357.87,
+    "patient_due": 7168.18,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5445-Xn25"
+  },
+  {
+    "id": "7bcd7ef3-a45e-43a3-a147-7f239000f56d",
+    "patient_id": "P0099",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "Consultation",
+      "Medication"
+    ],
+    "total_amount": 31181.12,
+    "insurance_covered": 27610.66,
+    "patient_due": 3570.46,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7571-wC29"
+  },
+  {
+    "id": "55e514ee-fcb2-47a3-95c3-2ce8cee77e3a",
+    "patient_id": "P0063",
+    "invoice_date": "2026-02-14",
+    "services": [
+      "Surgery",
+      "Imaging"
+    ],
+    "total_amount": 25388.42,
+    "insurance_covered": 8579.66,
+    "patient_due": 16808.76,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5864-mH65"
+  },
+  {
+    "id": "243116d0-12b7-4c5b-9403-672f17d901e2",
+    "patient_id": "P0024",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Lab Tests",
+      "Emergency Care",
+      "Medication",
+      "ICU Stay"
+    ],
+    "total_amount": 23294.9,
+    "insurance_covered": 962.46,
+    "patient_due": 22332.44,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3199-GP32"
+  },
+  {
+    "id": "7639bde7-cb63-4cfd-a77e-580a86265f11",
+    "patient_id": "P0278",
+    "invoice_date": "2026-02-03",
+    "services": [
+      "Imaging",
+      "Surgery",
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 27681.53,
+    "insurance_covered": 16598.1,
+    "patient_due": 11083.43,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1283-HK65"
+  },
+  {
+    "id": "3337e075-4a6b-4a0b-917e-83bc39895d6a",
+    "patient_id": "P0084",
+    "invoice_date": "2026-02-16",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 5921.24,
+    "insurance_covered": 1362.11,
+    "patient_due": 4559.13,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5152-oU19"
+  },
+  {
+    "id": "3765d7a0-a804-4ffa-8fb0-d68ec5e04a65",
+    "patient_id": "P0421",
+    "invoice_date": "2026-01-25",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 36198.61,
+    "insurance_covered": 25854.18,
+    "patient_due": 10344.43,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5783-mc73"
+  },
+  {
+    "id": "2a61d1c1-60c5-4295-a6b2-e9cfeccfd744",
+    "patient_id": "P0438",
+    "invoice_date": "2026-03-17",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 49300.42,
+    "insurance_covered": 11235.63,
+    "patient_due": 38064.79,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3586-Uw86"
+  },
+  {
+    "id": "73346890-f135-44db-93a5-8745dead4f9d",
+    "patient_id": "P0233",
+    "invoice_date": "2026-02-28",
+    "services": [
+      "Consultation",
+      "Surgery",
+      "Emergency Care",
+      "ICU Stay"
+    ],
+    "total_amount": 42151.25,
+    "insurance_covered": 6528.92,
+    "patient_due": 35622.33,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5804-mj84"
+  },
+  {
+    "id": "24c8f07e-f7a3-4055-8b74-eb6e8df1908a",
+    "patient_id": "P0313",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 6978.48,
+    "insurance_covered": 4579.86,
+    "patient_due": 2398.62,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-0142-BH22"
+  },
+  {
+    "id": "6ea7b812-2517-49cd-816c-10c9eab51574",
+    "patient_id": "P0275",
+    "invoice_date": "2026-03-16",
+    "services": [
+      "Surgery",
+      "Physiotherapy",
+      "Emergency Care",
+      "ICU Stay"
+    ],
+    "total_amount": 22570.68,
+    "insurance_covered": 16127.45,
+    "patient_due": 6443.23,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7554-CA48"
+  },
+  {
+    "id": "c375ef18-bb6d-4306-acc6-3afe42eb9e47",
+    "patient_id": "P0362",
+    "invoice_date": "2026-01-26",
+    "services": [
+      "Emergency Care",
+      "Physiotherapy",
+      "Surgery",
+      "Imaging"
+    ],
+    "total_amount": 14486.96,
+    "insurance_covered": 2779.68,
+    "patient_due": 11707.28,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5536-Nl04"
+  },
+  {
+    "id": "c8c53dbe-9274-4b52-837a-5f6534b6de9b",
+    "patient_id": "P0162",
+    "invoice_date": "2026-04-12",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 27665.54,
+    "insurance_covered": 2871.11,
+    "patient_due": 24794.43,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7346-cV46"
+  },
+  {
+    "id": "1f8f1034-40d4-4f4d-acd6-0b51f4b75c9e",
+    "patient_id": "P0076",
+    "invoice_date": "2026-01-29",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 14298.09,
+    "insurance_covered": 2139.18,
+    "patient_due": 12158.91,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7293-CM57"
+  },
+  {
+    "id": "01b8f2ab-e039-4f42-99c9-bb344ac5e879",
+    "patient_id": "P0135",
+    "invoice_date": "2026-02-20",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 16342.34,
+    "insurance_covered": 11259.04,
+    "patient_due": 5083.3,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6724-ba03"
+  },
+  {
+    "id": "e2ba1cf4-556e-41b7-95e8-36a974a9dbd2",
+    "patient_id": "P0047",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "Imaging",
+      "Lab Tests",
+      "Physiotherapy",
+      "ICU Stay"
+    ],
+    "total_amount": 6476.75,
+    "insurance_covered": 3566.63,
+    "patient_due": 2910.12,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8033-pc42"
+  },
+  {
+    "id": "e54f6154-6d1a-477f-b6bb-b490c46ee349",
+    "patient_id": "P0407",
+    "invoice_date": "2026-04-08",
+    "services": [
+      "Imaging",
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 29445.92,
+    "insurance_covered": 14261.18,
+    "patient_due": 15184.74,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6849-tr66"
+  },
+  {
+    "id": "7e89aa37-9ef1-4967-9077-59c5f3e5c2d9",
+    "patient_id": "P0359",
+    "invoice_date": "2026-03-07",
+    "services": [
+      "Consultation",
+      "Lab Tests",
+      "ICU Stay"
+    ],
+    "total_amount": 24470.26,
+    "insurance_covered": 14620.36,
+    "patient_due": 9849.9,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-0374-Mx47"
+  },
+  {
+    "id": "951a9219-c07f-47cc-9c35-c398559bff12",
+    "patient_id": "P0202",
+    "invoice_date": "2026-03-20",
+    "services": [
+      "Emergency Care",
+      "Physiotherapy",
+      "Surgery"
+    ],
+    "total_amount": 42664.63,
+    "insurance_covered": 6221.91,
+    "patient_due": 36442.72,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7192-Dt14"
+  },
+  {
+    "id": "5e3cfcdd-e61e-483f-90ce-ddf2a27d3b38",
+    "patient_id": "P0126",
+    "invoice_date": "2026-01-26",
+    "services": [
+      "Imaging",
+      "Medication",
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 40799.5,
+    "insurance_covered": 2257.36,
+    "patient_due": 38542.14,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5098-RI54"
+  },
+  {
+    "id": "8343fb17-5011-4a0f-9e43-748a99143c69",
+    "patient_id": "P0052",
+    "invoice_date": "2026-03-02",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 24365.16,
+    "insurance_covered": 11215.75,
+    "patient_due": 13149.41,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0455-gh98"
+  },
+  {
+    "id": "e98b3600-c467-4729-97d1-8aee086a5c5e",
+    "patient_id": "P0482",
+    "invoice_date": "2026-03-30",
+    "services": [
+      "Lab Tests",
+      "Consultation",
+      "Medication",
+      "Emergency Care"
+    ],
+    "total_amount": 10280.5,
+    "insurance_covered": 829.7,
+    "patient_due": 9450.8,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8689-aY30"
+  },
+  {
+    "id": "7d5f0e7e-323f-40e0-9a65-7c222122f2bd",
+    "patient_id": "P0347",
+    "invoice_date": "2026-02-25",
+    "services": [
+      "Consultation",
+      "ICU Stay",
+      "Emergency Care"
+    ],
+    "total_amount": 4208.09,
+    "insurance_covered": 141.02,
+    "patient_due": 4067.07,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7425-WE29"
+  },
+  {
+    "id": "b12422c4-4a84-4cb7-87c6-6ef4a4be96e7",
+    "patient_id": "P0464",
+    "invoice_date": "2026-02-11",
+    "services": [
+      "Emergency Care",
+      "ICU Stay",
+      "Consultation",
+      "Medication"
+    ],
+    "total_amount": 28892.85,
+    "insurance_covered": 4042.89,
+    "patient_due": 24849.96,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-1605-kA30"
+  },
+  {
+    "id": "96641922-917d-4720-9940-8158d5796151",
+    "patient_id": "P0288",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "Surgery",
+      "Physiotherapy",
+      "Imaging"
+    ],
+    "total_amount": 40530.89,
+    "insurance_covered": 32791.82,
+    "patient_due": 7739.07,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6950-YV03"
+  },
+  {
+    "id": "196b3712-fc35-46ec-aa80-09ccbfe13ad1",
+    "patient_id": "P0324",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 14974.2,
+    "insurance_covered": 2216.48,
+    "patient_due": 12757.72,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9335-qt14"
+  },
+  {
+    "id": "f3784fa5-7973-4c3e-ab6a-2cff1e90c1c3",
+    "patient_id": "P0053",
+    "invoice_date": "2026-02-12",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 20775.79,
+    "insurance_covered": 16483.79,
+    "patient_due": 4292.0,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6432-tv65"
+  },
+  {
+    "id": "2d8a3b9b-22f9-48d4-b55c-e57157a16d4e",
+    "patient_id": "P0091",
+    "invoice_date": "2026-03-28",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 20291.05,
+    "insurance_covered": 1978.43,
+    "patient_due": 18312.62,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-4897-qK60"
+  },
+  {
+    "id": "4380f8d9-f62d-4858-af3d-9d959db21611",
+    "patient_id": "P0172",
+    "invoice_date": "2026-03-18",
+    "services": [
+      "Lab Tests",
+      "Medication",
+      "Surgery",
+      "Physiotherapy"
+    ],
+    "total_amount": 49241.07,
+    "insurance_covered": 22144.1,
+    "patient_due": 27096.97,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6777-en23"
+  },
+  {
+    "id": "1a408685-dc15-4cb4-8015-eb19d8d95b20",
+    "patient_id": "P0319",
+    "invoice_date": "2026-01-27",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 17447.39,
+    "insurance_covered": 14032.22,
+    "patient_due": 3415.17,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8956-AS27"
+  },
+  {
+    "id": "d2591020-8482-4dd5-a0b8-931ab70a5bf7",
+    "patient_id": "P0131",
+    "invoice_date": "2026-03-06",
+    "services": [
+      "Medication",
+      "Emergency Care",
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 46406.47,
+    "insurance_covered": 20749.45,
+    "patient_due": 25657.02,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5950-fg23"
+  },
+  {
+    "id": "0de2280d-3927-40f6-b7a9-75db3dcfced9",
+    "patient_id": "P0034",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 15682.46,
+    "insurance_covered": 6812.0,
+    "patient_due": 8870.46,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9685-kF07"
+  },
+  {
+    "id": "e9a8b1c3-855f-4115-9541-12026995f9e0",
+    "patient_id": "P0480",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 11354.46,
+    "insurance_covered": 4887.12,
+    "patient_due": 6467.34,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5963-nm93"
+  },
+  {
+    "id": "4b8c2626-2aa9-44da-8efe-a1c1142f00d2",
+    "patient_id": "P0178",
+    "invoice_date": "2026-04-18",
+    "services": [
+      "Surgery",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 11856.84,
+    "insurance_covered": 6639.62,
+    "patient_due": 5217.22,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-9088-AI37"
+  },
+  {
+    "id": "f6e31f5f-f19d-4859-99a3-6122686957c7",
+    "patient_id": "P0474",
+    "invoice_date": "2026-04-16",
+    "services": [
+      "Emergency Care",
+      "Consultation"
+    ],
+    "total_amount": 38114.51,
+    "insurance_covered": 33254.34,
+    "patient_due": 4860.17,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-9259-pO48"
+  },
+  {
+    "id": "5f48ea7c-1357-4282-acfd-f06bd3fa92ee",
+    "patient_id": "P0409",
+    "invoice_date": "2026-03-20",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 42207.24,
+    "insurance_covered": 3271.96,
+    "patient_due": 38935.28,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3575-aH14"
+  },
+  {
+    "id": "05896a22-ef1c-42b4-9138-7e6b76976b71",
+    "patient_id": "P0331",
+    "invoice_date": "2026-02-21",
+    "services": [
+      "Imaging",
+      "Physiotherapy",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 10970.38,
+    "insurance_covered": 5249.58,
+    "patient_due": 5720.8,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6266-IT12"
+  },
+  {
+    "id": "a5583fff-09c1-4079-ae8d-c23454ca1a2f",
+    "patient_id": "P0481",
+    "invoice_date": "2026-02-06",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 13250.75,
+    "insurance_covered": 171.31,
+    "patient_due": 13079.44,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-2135-RF31"
+  },
+  {
+    "id": "ca200168-a6fa-40b4-bfc0-2bafbb855046",
+    "patient_id": "P0248",
+    "invoice_date": "2026-02-04",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 37862.15,
+    "insurance_covered": 12191.42,
+    "patient_due": 25670.73,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-2657-as16"
+  },
+  {
+    "id": "57cd3566-0e5b-40a5-bd68-522971f37d27",
+    "patient_id": "P0212",
+    "invoice_date": "2026-02-21",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 3771.95,
+    "insurance_covered": 1727.37,
+    "patient_due": 2044.58,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5544-Bp14"
+  },
+  {
+    "id": "45bab4c5-2168-4598-93e4-859845190bf6",
+    "patient_id": "P0159",
+    "invoice_date": "2026-01-22",
+    "services": [
+      "Medication",
+      "Consultation"
+    ],
+    "total_amount": 48871.83,
+    "insurance_covered": 29845.28,
+    "patient_due": 19026.55,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8629-Tg47"
+  },
+  {
+    "id": "a36f5d26-65f6-4406-b713-0e71a4d4e333",
+    "patient_id": "P0498",
+    "invoice_date": "2026-04-10",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 8358.92,
+    "insurance_covered": 3869.06,
+    "patient_due": 4489.86,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2256-IW57"
+  },
+  {
+    "id": "f296844b-3398-41a7-872f-a8551d510609",
+    "patient_id": "P0396",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Physiotherapy",
+      "Imaging",
+      "Emergency Care"
+    ],
+    "total_amount": 45135.26,
+    "insurance_covered": 2203.47,
+    "patient_due": 42931.79,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4496-yP33"
+  },
+  {
+    "id": "3ab48cc9-6676-4765-9e4c-324793f64d0e",
+    "patient_id": "P0040",
+    "invoice_date": "2026-04-05",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 32075.71,
+    "insurance_covered": 20821.81,
+    "patient_due": 11253.9,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2896-jU84"
+  },
+  {
+    "id": "b57c6f4c-6028-4782-94be-949b77fbd9b1",
+    "patient_id": "P0227",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "Emergency Care",
+      "Consultation"
+    ],
+    "total_amount": 35348.58,
+    "insurance_covered": 4777.48,
+    "patient_due": 30571.1,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-8328-qy10"
+  },
+  {
+    "id": "4b987b1b-1bc9-490b-a9ac-4331a76e628b",
+    "patient_id": "P0140",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "Surgery",
+      "Physiotherapy"
+    ],
+    "total_amount": 45410.29,
+    "insurance_covered": 13170.99,
+    "patient_due": 32239.3,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7829-Ok09"
+  },
+  {
+    "id": "d78a4c24-be75-4854-8d2a-8761a7c511c5",
+    "patient_id": "P0293",
+    "invoice_date": "2026-04-13",
+    "services": [
+      "Medication",
+      "Physiotherapy"
+    ],
+    "total_amount": 3061.23,
+    "insurance_covered": 229.28,
+    "patient_due": 2831.95,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5490-KM84"
+  },
+  {
+    "id": "98fa3336-302f-4163-b236-fc8a331f4722",
+    "patient_id": "P0094",
+    "invoice_date": "2026-03-12",
+    "services": [
+      "Lab Tests",
+      "Medication",
+      "ICU Stay"
+    ],
+    "total_amount": 23150.08,
+    "insurance_covered": 833.03,
+    "patient_due": 22317.05,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3440-jt11"
+  },
+  {
+    "id": "2e9a0f48-d78b-45c2-8ff4-e269b7d6b5fd",
+    "patient_id": "P0215",
+    "invoice_date": "2026-02-15",
+    "services": [
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 39087.85,
+    "insurance_covered": 30458.86,
+    "patient_due": 8628.99,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0282-Zn53"
+  },
+  {
+    "id": "af690dde-5dc9-4fa0-8acd-ead4a9dfcace",
+    "patient_id": "P0287",
+    "invoice_date": "2026-02-28",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 1161.97,
+    "insurance_covered": 847.09,
+    "patient_due": 314.88,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8939-OS14"
+  },
+  {
+    "id": "efc10133-2283-4177-909c-65498cd7ec6d",
+    "patient_id": "P0051",
+    "invoice_date": "2026-03-19",
+    "services": [
+      "Physiotherapy",
+      "Medication",
+      "Surgery"
+    ],
+    "total_amount": 49069.72,
+    "insurance_covered": 1341.14,
+    "patient_due": 47728.58,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6976-cV85"
+  },
+  {
+    "id": "f86638dc-7755-4bd3-bcb0-84ee858e55b0",
+    "patient_id": "P0366",
+    "invoice_date": "2026-03-01",
+    "services": [
+      "Medication",
+      "Lab Tests",
+      "Physiotherapy",
+      "Consultation"
+    ],
+    "total_amount": 36385.88,
+    "insurance_covered": 32717.63,
+    "patient_due": 3668.25,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9440-tL80"
+  },
+  {
+    "id": "e3f372cf-d506-42c5-8cdb-8b711dcaf1b2",
+    "patient_id": "P0196",
+    "invoice_date": "2026-04-18",
+    "services": [
+      "Emergency Care",
+      "Medication"
+    ],
+    "total_amount": 39957.37,
+    "insurance_covered": 18173.46,
+    "patient_due": 21783.91,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-6685-Aa67"
+  },
+  {
+    "id": "b46a3700-1a75-4d52-a01b-a247d9dac155",
+    "patient_id": "P0174",
+    "invoice_date": "2026-02-01",
+    "services": [
+      "Surgery",
+      "Emergency Care",
+      "Medication"
+    ],
+    "total_amount": 44298.74,
+    "insurance_covered": 28224.46,
+    "patient_due": 16074.28,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6659-ES82"
+  },
+  {
+    "id": "d11c0951-d07d-406c-884b-60cea010780c",
+    "patient_id": "P0368",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Emergency Care",
+      "Physiotherapy"
+    ],
+    "total_amount": 14976.36,
+    "insurance_covered": 3023.54,
+    "patient_due": 11952.82,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2209-AC10"
+  },
+  {
+    "id": "de1acfbb-69fc-4d01-9294-33f7c491a1fe",
+    "patient_id": "P0258",
+    "invoice_date": "2026-02-03",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 25870.95,
+    "insurance_covered": 8684.66,
+    "patient_due": 17186.29,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1441-kM76"
+  },
+  {
+    "id": "6732d0f2-57f8-4f83-b857-6c60a0b5d1c4",
+    "patient_id": "P0209",
+    "invoice_date": "2026-03-21",
+    "services": [
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 16808.67,
+    "insurance_covered": 2691.61,
+    "patient_due": 14117.06,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-8396-dg30"
+  },
+  {
+    "id": "b7408e13-42b1-40f3-8982-969e239b6534",
+    "patient_id": "P0358",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "Lab Tests",
+      "Surgery",
+      "ICU Stay"
+    ],
+    "total_amount": 42341.66,
+    "insurance_covered": 26866.34,
+    "patient_due": 15475.32,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-2946-jQ25"
+  },
+  {
+    "id": "1e8bae79-e846-4bde-9f73-b5b6222b333e",
+    "patient_id": "P0175",
+    "invoice_date": "2026-03-19",
+    "services": [
+      "Surgery",
+      "Imaging"
+    ],
+    "total_amount": 16900.41,
+    "insurance_covered": 3615.0,
+    "patient_due": 13285.41,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6928-if82"
+  },
+  {
+    "id": "cc081107-80d9-4d9e-9c22-dd5f2ec07ec2",
+    "patient_id": "P0017",
+    "invoice_date": "2026-02-12",
+    "services": [
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 6842.83,
+    "insurance_covered": 692.92,
+    "patient_due": 6149.91,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8141-vS44"
+  },
+  {
+    "id": "716611ef-4e5c-4ed0-b277-c1b689b51087",
+    "patient_id": "P0149",
+    "invoice_date": "2026-03-30",
+    "services": [
+      "Surgery",
+      "Emergency Care",
+      "ICU Stay"
+    ],
+    "total_amount": 31461.17,
+    "insurance_covered": 3081.16,
+    "patient_due": 28380.01,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5979-Dg44"
+  },
+  {
+    "id": "d81e0fcc-571b-4a91-99fb-7efa989b5cb7",
+    "patient_id": "P0027",
+    "invoice_date": "2026-01-26",
+    "services": [
+      "Lab Tests",
+      "ICU Stay",
+      "Emergency Care",
+      "Imaging"
+    ],
+    "total_amount": 48030.52,
+    "insurance_covered": 12066.3,
+    "patient_due": 35964.22,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7649-Np80"
+  },
+  {
+    "id": "50ecf6d5-9a93-4116-9d87-13866f6363ae",
+    "patient_id": "P0395",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 1777.34,
+    "insurance_covered": 1368.19,
+    "patient_due": 409.15,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6869-lg52"
+  },
+  {
+    "id": "2cc9efce-25c1-412b-8ac1-d1120d4cd21e",
+    "patient_id": "P0074",
+    "invoice_date": "2026-02-10",
+    "services": [
+      "Consultation",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 18695.58,
+    "insurance_covered": 5770.75,
+    "patient_due": 12924.83,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4291-nq24"
+  },
+  {
+    "id": "ece87c85-1569-494e-8224-add8ef93b2c0",
+    "patient_id": "P0295",
+    "invoice_date": "2026-03-01",
+    "services": [
+      "Surgery",
+      "Medication",
+      "Emergency Care"
+    ],
+    "total_amount": 6371.72,
+    "insurance_covered": 3787.22,
+    "patient_due": 2584.5,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9304-BS84"
+  },
+  {
+    "id": "0ab5da25-7939-4c0a-a006-45ea326565d3",
+    "patient_id": "P0089",
+    "invoice_date": "2026-04-12",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 18260.27,
+    "insurance_covered": 13525.29,
+    "patient_due": 4734.98,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8849-qD53"
+  },
+  {
+    "id": "e73dd8cf-f62b-45b4-8f61-b8e21e39aa06",
+    "patient_id": "P0228",
+    "invoice_date": "2026-02-02",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Lab Tests",
+      "ICU Stay"
+    ],
+    "total_amount": 31715.61,
+    "insurance_covered": 25116.26,
+    "patient_due": 6599.35,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-8035-Wv57"
+  },
+  {
+    "id": "c2278e2d-de4f-4a9e-a8d0-5a9ac254b604",
+    "patient_id": "P0184",
+    "invoice_date": "2026-02-19",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 31316.78,
+    "insurance_covered": 21964.04,
+    "patient_due": 9352.74,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5510-kZ99"
+  },
+  {
+    "id": "9c78b5fa-05ff-43fc-a07b-5a9e9b571a37",
+    "patient_id": "P0150",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 34978.69,
+    "insurance_covered": 14562.79,
+    "patient_due": 20415.9,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4639-jt59"
+  },
+  {
+    "id": "0bafa5e4-5d87-447a-9d3c-edd102c09b89",
+    "patient_id": "P0310",
+    "invoice_date": "2026-02-24",
+    "services": [
+      "Lab Tests",
+      "Consultation",
+      "Imaging"
+    ],
+    "total_amount": 34589.36,
+    "insurance_covered": 20658.68,
+    "patient_due": 13930.68,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7218-NJ98"
+  },
+  {
+    "id": "ff27501d-e46f-4025-83b4-87a41db8cec6",
+    "patient_id": "P0158",
+    "invoice_date": "2026-03-21",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 831.83,
+    "insurance_covered": 523.03,
+    "patient_due": 308.8,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7315-Km43"
+  },
+  {
+    "id": "607de528-1e50-4ac9-9805-1dc31dedf875",
+    "patient_id": "P0001",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Imaging",
+      "Medication",
+      "Consultation"
+    ],
+    "total_amount": 13476.9,
+    "insurance_covered": 6571.88,
+    "patient_due": 6905.02,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5282-Kg17"
+  },
+  {
+    "id": "e371aa3a-de75-4163-9c3e-605f7ecd1166",
+    "patient_id": "P0256",
+    "invoice_date": "2026-03-15",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 6010.95,
+    "insurance_covered": 124.55,
+    "patient_due": 5886.4,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-0289-wC95"
+  },
+  {
+    "id": "d490ac7b-2e4b-49c8-bd82-70b27b4125eb",
+    "patient_id": "P0067",
+    "invoice_date": "2026-04-07",
+    "services": [
+      "ICU Stay",
+      "Surgery",
+      "Consultation"
+    ],
+    "total_amount": 1248.43,
+    "insurance_covered": 177.75,
+    "patient_due": 1070.68,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7641-og61"
+  },
+  {
+    "id": "96848b64-16b1-4536-8078-0549fe439828",
+    "patient_id": "P0042",
+    "invoice_date": "2026-01-24",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 1484.68,
+    "insurance_covered": 176.91,
+    "patient_due": 1307.77,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0474-Ro61"
+  },
+  {
+    "id": "9e46e65f-004c-4ba5-9a89-ed42939a06d9",
+    "patient_id": "P0061",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "Imaging",
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 28179.09,
+    "insurance_covered": 10151.39,
+    "patient_due": 18027.7,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2881-uF22"
+  },
+  {
+    "id": "365c7c54-755b-4c76-a8dc-5294264731c8",
+    "patient_id": "P0161",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Physiotherapy",
+      "Lab Tests"
+    ],
+    "total_amount": 49047.03,
+    "insurance_covered": 35697.65,
+    "patient_due": 13349.38,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3934-II83"
+  },
+  {
+    "id": "d71c3f83-1606-4321-8d93-e24939e2789e",
+    "patient_id": "P0032",
+    "invoice_date": "2026-02-27",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 7765.4,
+    "insurance_covered": 2912.88,
+    "patient_due": 4852.52,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2860-pw81"
+  },
+  {
+    "id": "3c59c98a-c268-45ea-9e8e-a060ded6da38",
+    "patient_id": "P0422",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "Imaging",
+      "Consultation",
+      "Surgery"
+    ],
+    "total_amount": 21833.05,
+    "insurance_covered": 7115.5,
+    "patient_due": 14717.55,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0925-Tq48"
+  },
+  {
+    "id": "048d3ce5-0a90-424c-ae6c-74ae6a185268",
+    "patient_id": "P0012",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "Physiotherapy",
+      "Imaging"
+    ],
+    "total_amount": 25031.69,
+    "insurance_covered": 15091.28,
+    "patient_due": 9940.41,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5369-te69"
+  },
+  {
+    "id": "ef5dd299-a3fe-4aaa-a621-92e1400ecb8a",
+    "patient_id": "P0072",
+    "invoice_date": "2026-03-01",
+    "services": [
+      "Medication",
+      "Lab Tests",
+      "Surgery"
+    ],
+    "total_amount": 32224.04,
+    "insurance_covered": 10356.46,
+    "patient_due": 21867.58,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-8448-Bu60"
+  },
+  {
+    "id": "bd5f72d1-273f-4b3d-a676-2ed44c32d256",
+    "patient_id": "P0414",
+    "invoice_date": "2026-01-23",
+    "services": [
+      "Consultation",
+      "Lab Tests",
+      "Surgery",
+      "Imaging"
+    ],
+    "total_amount": 35399.76,
+    "insurance_covered": 9222.94,
+    "patient_due": 26176.82,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5283-hY97"
+  },
+  {
+    "id": "74dd8326-4088-4905-a33f-1b215055b6d3",
+    "patient_id": "P0104",
+    "invoice_date": "2026-04-08",
+    "services": [
+      "ICU Stay",
+      "Physiotherapy"
+    ],
+    "total_amount": 41855.66,
+    "insurance_covered": 36327.99,
+    "patient_due": 5527.67,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5901-vG57"
+  },
+  {
+    "id": "059aab28-cef5-4fd5-9170-2006fc9de9c6",
+    "patient_id": "P0348",
+    "invoice_date": "2026-02-25",
+    "services": [
+      "Physiotherapy",
+      "Lab Tests"
+    ],
+    "total_amount": 15089.46,
+    "insurance_covered": 10656.47,
+    "patient_due": 4432.99,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9588-cB42"
+  },
+  {
+    "id": "16236329-c470-48ff-82e0-e5b5df882046",
+    "patient_id": "P0021",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 40764.58,
+    "insurance_covered": 18005.19,
+    "patient_due": 22759.39,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0522-vN07"
+  },
+  {
+    "id": "b8410f3d-9f54-4f48-a3f7-45d50c1cba67",
+    "patient_id": "P0141",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Surgery",
+      "Lab Tests",
+      "Physiotherapy"
+    ],
+    "total_amount": 4843.49,
+    "insurance_covered": 3427.08,
+    "patient_due": 1416.41,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7714-Rq35"
+  },
+  {
+    "id": "e856da69-9d05-4ca0-9f02-11f952260d72",
+    "patient_id": "P0354",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Imaging",
+      "Emergency Care",
+      "Physiotherapy",
+      "Medication"
+    ],
+    "total_amount": 20670.17,
+    "insurance_covered": 3870.78,
+    "patient_due": 16799.39,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7939-Wl89"
+  },
+  {
+    "id": "9ff02a6b-7561-4d35-b954-025e64a5e636",
+    "patient_id": "P0147",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "ICU Stay",
+      "Emergency Care"
+    ],
+    "total_amount": 31519.19,
+    "insurance_covered": 12394.74,
+    "patient_due": 19124.45,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1544-MC55"
+  },
+  {
+    "id": "05b0d80e-67b6-45dd-a4e6-243f167d8a38",
+    "patient_id": "P0453",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 4834.84,
+    "insurance_covered": 4280.32,
+    "patient_due": 554.52,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-4451-yt36"
+  },
+  {
+    "id": "9595f85f-ff80-4ecf-8a76-17143940afb5",
+    "patient_id": "P0436",
+    "invoice_date": "2026-03-27",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 12610.76,
+    "insurance_covered": 5799.29,
+    "patient_due": 6811.47,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5522-dr96"
+  },
+  {
+    "id": "5271a89a-9a54-4b61-bafb-605f96cedb63",
+    "patient_id": "P0404",
+    "invoice_date": "2026-04-05",
+    "services": [
+      "Surgery",
+      "Imaging"
+    ],
+    "total_amount": 33530.77,
+    "insurance_covered": 3473.13,
+    "patient_due": 30057.64,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-4168-VJ05"
+  },
+  {
+    "id": "8519e427-2204-4b4b-aa5c-b662c6fac999",
+    "patient_id": "P0290",
+    "invoice_date": "2026-02-17",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 37100.8,
+    "insurance_covered": 21646.83,
+    "patient_due": 15453.97,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2611-rO05"
+  },
+  {
+    "id": "025cd713-2652-4815-8a72-9dfa503e5337",
+    "patient_id": "P0384",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "Surgery",
+      "Consultation",
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 24940.77,
+    "insurance_covered": 11859.26,
+    "patient_due": 13081.51,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1308-nZ29"
+  },
+  {
+    "id": "54a3ee83-4f63-4279-92c7-c18f8594dfbc",
+    "patient_id": "P0087",
+    "invoice_date": "2026-01-29",
+    "services": [
+      "Physiotherapy",
+      "Lab Tests"
+    ],
+    "total_amount": 47762.35,
+    "insurance_covered": 39155.96,
+    "patient_due": 8606.39,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9443-Hs19"
+  },
+  {
+    "id": "e9ac9b0f-6c34-4097-8a7d-7caecd58e02d",
+    "patient_id": "P0232",
+    "invoice_date": "2026-03-11",
+    "services": [
+      "Surgery",
+      "Physiotherapy"
+    ],
+    "total_amount": 6043.17,
+    "insurance_covered": 2005.59,
+    "patient_due": 4037.58,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1469-WY58"
+  },
+  {
+    "id": "83ff836b-c171-400d-84b8-dd16e9967fa8",
+    "patient_id": "P0164",
+    "invoice_date": "2026-03-14",
+    "services": [
+      "ICU Stay",
+      "Emergency Care",
+      "Lab Tests",
+      "Surgery"
+    ],
+    "total_amount": 26080.19,
+    "insurance_covered": 21593.83,
+    "patient_due": 4486.36,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1089-NG87"
+  },
+  {
+    "id": "773e785e-fdf2-4939-a053-ff3c27f406e5",
+    "patient_id": "P0271",
+    "invoice_date": "2026-03-05",
+    "services": [
+      "Medication",
+      "Surgery",
+      "Emergency Care"
+    ],
+    "total_amount": 40919.88,
+    "insurance_covered": 14233.34,
+    "patient_due": 26686.54,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2855-xe98"
+  },
+  {
+    "id": "7ec57fa8-8454-49f3-b28a-fd0d89e15caa",
+    "patient_id": "P0427",
+    "invoice_date": "2026-02-25",
+    "services": [
+      "Medication",
+      "Imaging",
+      "Physiotherapy"
+    ],
+    "total_amount": 44367.42,
+    "insurance_covered": 15100.1,
+    "patient_due": 29267.32,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5345-ZZ61"
+  },
+  {
+    "id": "df2c9945-e6ac-4876-bab7-3a64e6c4a646",
+    "patient_id": "P0333",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "Surgery",
+      "Emergency Care"
+    ],
+    "total_amount": 13924.05,
+    "insurance_covered": 7642.96,
+    "patient_due": 6281.09,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-2158-wA74"
+  },
+  {
+    "id": "efcba0fc-7b04-48eb-8aa9-bfcd69f80525",
+    "patient_id": "P0378",
+    "invoice_date": "2026-04-07",
+    "services": [
+      "Imaging",
+      "Medication",
+      "Physiotherapy",
+      "Lab Tests"
+    ],
+    "total_amount": 18117.14,
+    "insurance_covered": 10148.62,
+    "patient_due": 7968.52,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4858-aQ24"
+  },
+  {
+    "id": "778a1fe5-c82f-43df-9fec-24e92f88f715",
+    "patient_id": "P0153",
+    "invoice_date": "2026-02-18",
+    "services": [
+      "Consultation",
+      "Medication"
+    ],
+    "total_amount": 20779.36,
+    "insurance_covered": 14882.02,
+    "patient_due": 5897.34,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3481-cz96"
+  },
+  {
+    "id": "8794cb79-bad5-483b-8b95-12065a57adbe",
+    "patient_id": "P0023",
+    "invoice_date": "2026-03-14",
+    "services": [
+      "Lab Tests",
+      "ICU Stay",
+      "Surgery",
+      "Medication"
+    ],
+    "total_amount": 47738.39,
+    "insurance_covered": 11613.71,
+    "patient_due": 36124.68,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7661-EE98"
+  },
+  {
+    "id": "200ff9bf-6cb0-4f42-9499-1c19832a4487",
+    "patient_id": "P0372",
+    "invoice_date": "2026-03-20",
+    "services": [
+      "ICU Stay",
+      "Lab Tests"
+    ],
+    "total_amount": 25745.5,
+    "insurance_covered": 16785.79,
+    "patient_due": 8959.71,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-9471-fl79"
+  },
+  {
+    "id": "f944b733-64f6-4bc9-8b28-30244588e29f",
+    "patient_id": "P0449",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 8346.7,
+    "insurance_covered": 5978.87,
+    "patient_due": 2367.83,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7794-pN88"
+  },
+  {
+    "id": "d1832dcf-7c64-40fe-bf86-85726742b51a",
+    "patient_id": "P0151",
+    "invoice_date": "2026-04-11",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 29357.11,
+    "insurance_covered": 3956.35,
+    "patient_due": 25400.76,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2494-JS06"
+  },
+  {
+    "id": "c7efe30c-b8bc-4d40-8899-da32df9954bb",
+    "patient_id": "P0239",
+    "invoice_date": "2026-03-08",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 43477.36,
+    "insurance_covered": 16696.66,
+    "patient_due": 26780.7,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9862-Fx94"
+  },
+  {
+    "id": "2ab83e97-d158-4c2f-a7c6-7ebb063be15f",
+    "patient_id": "P0224",
+    "invoice_date": "2026-02-20",
+    "services": [
+      "Emergency Care",
+      "Physiotherapy"
+    ],
+    "total_amount": 9242.66,
+    "insurance_covered": 1625.38,
+    "patient_due": 7617.28,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-9188-WS06"
+  },
+  {
+    "id": "e1afbd70-d71e-4cc8-8e3a-9b7d92bdb01e",
+    "patient_id": "P0026",
+    "invoice_date": "2026-02-25",
+    "services": [
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 39382.57,
+    "insurance_covered": 33165.82,
+    "patient_due": 6216.75,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6071-sL20"
+  },
+  {
+    "id": "6a790089-6e8d-4364-9368-0406f6121a50",
+    "patient_id": "P0369",
+    "invoice_date": "2026-01-24",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 19223.37,
+    "insurance_covered": 1363.81,
+    "patient_due": 17859.56,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9583-Wz61"
+  },
+  {
+    "id": "e68a918c-ba65-4332-beed-45419b59d25b",
+    "patient_id": "P0120",
+    "invoice_date": "2026-03-08",
+    "services": [
+      "Lab Tests",
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 5490.74,
+    "insurance_covered": 3234.21,
+    "patient_due": 2256.53,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6790-AR28"
+  },
+  {
+    "id": "aa1e20eb-d464-4788-8f9b-90336a427b5f",
+    "patient_id": "P0176",
+    "invoice_date": "2026-01-27",
+    "services": [
+      "Medication",
+      "Lab Tests",
+      "ICU Stay",
+      "Physiotherapy"
+    ],
+    "total_amount": 18852.21,
+    "insurance_covered": 7230.17,
+    "patient_due": 11622.04,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5542-JT15"
+  },
+  {
+    "id": "c5137700-e44f-4a41-adb2-1c612af7e617",
+    "patient_id": "P0391",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "Consultation",
+      "Lab Tests",
+      "Medication",
+      "Surgery"
+    ],
+    "total_amount": 17183.85,
+    "insurance_covered": 7199.77,
+    "patient_due": 9984.08,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-3924-HQ94"
+  },
+  {
+    "id": "ff3bd249-a037-4f27-9ed2-ff88fa384202",
+    "patient_id": "P0055",
+    "invoice_date": "2026-04-02",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 32355.7,
+    "insurance_covered": 15758.04,
+    "patient_due": 16597.66,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3904-wV27"
+  },
+  {
+    "id": "a5dedf63-e8a9-42ac-9c60-77a48494e334",
+    "patient_id": "P0247",
+    "invoice_date": "2026-04-02",
+    "services": [
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 8629.95,
+    "insurance_covered": 3815.82,
+    "patient_due": 4814.13,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-0842-Ec60"
+  },
+  {
+    "id": "52955fd0-902a-45a2-bbdc-7df46d2cb212",
+    "patient_id": "P0434",
+    "invoice_date": "2026-01-20",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 23300.35,
+    "insurance_covered": 11444.28,
+    "patient_due": 11856.07,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7943-Su87"
+  },
+  {
+    "id": "5fbb219d-5503-4569-af0e-44fd8b3ef319",
+    "patient_id": "P0058",
+    "invoice_date": "2026-02-01",
+    "services": [
+      "ICU Stay",
+      "Emergency Care",
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 5978.17,
+    "insurance_covered": 826.03,
+    "patient_due": 5152.14,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9023-LC87"
+  },
+  {
+    "id": "ba318cf0-bf2b-4980-9ac1-91a3849b3b76",
+    "patient_id": "P0299",
+    "invoice_date": "2026-04-02",
+    "services": [
+      "Medication",
+      "Consultation"
+    ],
+    "total_amount": 26747.09,
+    "insurance_covered": 6630.38,
+    "patient_due": 20116.71,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-2771-gq46"
+  },
+  {
+    "id": "d305468f-9a7b-4008-8d88-192f9437e242",
+    "patient_id": "P0210",
+    "invoice_date": "2026-02-11",
+    "services": [
+      "Imaging",
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 31637.07,
+    "insurance_covered": 10613.49,
+    "patient_due": 21023.58,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8569-ic14"
+  },
+  {
+    "id": "e661d0b2-db19-49cb-8160-16ab5abeee5f",
+    "patient_id": "P0492",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "Physiotherapy",
+      "Emergency Care"
+    ],
+    "total_amount": 11426.37,
+    "insurance_covered": 6750.19,
+    "patient_due": 4676.18,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3543-tC15"
+  },
+  {
+    "id": "0ed46a85-eb00-4927-a908-7b1390e050b7",
+    "patient_id": "P0317",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "ICU Stay",
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 19998.43,
+    "insurance_covered": 2836.8,
+    "patient_due": 17161.63,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0080-ga24"
+  },
+  {
+    "id": "8cd21fc0-5ebc-4e97-a772-e80f2ea1a7f3",
+    "patient_id": "P0124",
+    "invoice_date": "2026-02-14",
+    "services": [
+      "ICU Stay",
+      "Physiotherapy",
+      "Emergency Care"
+    ],
+    "total_amount": 40536.04,
+    "insurance_covered": 15751.61,
+    "patient_due": 24784.43,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-4831-qg05"
+  },
+  {
+    "id": "8c3ceebb-983a-4c88-b4d2-42dc5da20b18",
+    "patient_id": "P0044",
+    "invoice_date": "2026-02-28",
+    "services": [
+      "ICU Stay",
+      "Surgery",
+      "Physiotherapy"
+    ],
+    "total_amount": 45795.98,
+    "insurance_covered": 7971.29,
+    "patient_due": 37824.69,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-0645-Bx98"
+  },
+  {
+    "id": "4c0b7d98-4aa9-4dae-bb41-0fd73c23d792",
+    "patient_id": "P0276",
+    "invoice_date": "2026-02-16",
+    "services": [
+      "Consultation",
+      "Medication",
+      "Lab Tests",
+      "Surgery"
+    ],
+    "total_amount": 43879.34,
+    "insurance_covered": 32221.43,
+    "patient_due": 11657.91,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3798-cr14"
+  },
+  {
+    "id": "a0605c3d-29af-428a-b06a-42ddb7de6aa2",
+    "patient_id": "P0496",
+    "invoice_date": "2026-04-03",
+    "services": [
+      "Consultation",
+      "Medication",
+      "Imaging",
+      "Emergency Care"
+    ],
+    "total_amount": 5643.83,
+    "insurance_covered": 2700.65,
+    "patient_due": 2943.18,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-0667-Fb64"
+  },
+  {
+    "id": "ecdc6836-3002-4b47-8858-f315ac7605b9",
+    "patient_id": "P0412",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 32857.3,
+    "insurance_covered": 14652.19,
+    "patient_due": 18205.11,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7183-eN58"
+  },
+  {
+    "id": "a1a13f11-c7ab-4fbb-b3b1-e35aac13f4e7",
+    "patient_id": "P0002",
+    "invoice_date": "2026-01-28",
+    "services": [
+      "Emergency Care",
+      "Medication",
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 19818.02,
+    "insurance_covered": 16834.57,
+    "patient_due": 2983.45,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7886-hE98"
+  },
+  {
+    "id": "4a4ff444-39a2-4025-9db4-da1d99ea1f4f",
+    "patient_id": "P0467",
+    "invoice_date": "2026-02-05",
+    "services": [
+      "Emergency Care",
+      "Medication",
+      "ICU Stay",
+      "Imaging"
+    ],
+    "total_amount": 35190.63,
+    "insurance_covered": 30590.61,
+    "patient_due": 4600.02,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2745-ES44"
+  },
+  {
+    "id": "c21548ed-4350-49ac-b4cd-0380bcb70780",
+    "patient_id": "P0078",
+    "invoice_date": "2026-03-31",
+    "services": [
+      "Physiotherapy",
+      "Emergency Care",
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 42388.4,
+    "insurance_covered": 31173.2,
+    "patient_due": 11215.2,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9010-YF24"
+  },
+  {
+    "id": "b5fc2914-c183-4996-9d1c-8a0964a8f41b",
+    "patient_id": "P0134",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "Imaging",
+      "Physiotherapy"
+    ],
+    "total_amount": 36418.8,
+    "insurance_covered": 21176.49,
+    "patient_due": 15242.31,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7689-IL48"
+  },
+  {
+    "id": "bdb32e2e-0f27-4a44-8356-46353718f5e4",
+    "patient_id": "P0377",
+    "invoice_date": "2026-04-03",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 44399.67,
+    "insurance_covered": 24511.67,
+    "patient_due": 19888.0,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1372-sU41"
+  },
+  {
+    "id": "71cd98d7-572d-4d8b-a354-0fb485435058",
+    "patient_id": "P0148",
+    "invoice_date": "2026-01-26",
+    "services": [
+      "ICU Stay",
+      "Physiotherapy",
+      "Consultation",
+      "Surgery"
+    ],
+    "total_amount": 4226.78,
+    "insurance_covered": 2216.13,
+    "patient_due": 2010.65,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-0137-Bu72"
+  },
+  {
+    "id": "0eeccbb4-0e56-41e1-bbae-e2728ec385f5",
+    "patient_id": "P0079",
+    "invoice_date": "2026-04-18",
+    "services": [
+      "Surgery",
+      "Physiotherapy",
+      "ICU Stay"
+    ],
+    "total_amount": 5590.34,
+    "insurance_covered": 4776.22,
+    "patient_due": 814.12,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8435-Wb08"
+  },
+  {
+    "id": "0c1e8651-3a8d-4226-a57d-9fdc26cdf47a",
+    "patient_id": "P0069",
+    "invoice_date": "2026-02-24",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Lab Tests",
+      "Physiotherapy"
+    ],
+    "total_amount": 32510.11,
+    "insurance_covered": 16257.71,
+    "patient_due": 16252.4,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-5564-df28"
+  },
+  {
+    "id": "502ca005-dafd-4a7b-8be5-a8c6dfc2ab64",
+    "patient_id": "P0445",
+    "invoice_date": "2026-03-30",
+    "services": [
+      "Emergency Care",
+      "Consultation",
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 10292.15,
+    "insurance_covered": 4777.52,
+    "patient_due": 5514.63,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2117-vY99"
+  },
+  {
+    "id": "83d95bf3-8f97-4c50-bd68-08e836931bb6",
+    "patient_id": "P0273",
+    "invoice_date": "2026-04-06",
+    "services": [
+      "Lab Tests",
+      "ICU Stay",
+      "Medication",
+      "Emergency Care"
+    ],
+    "total_amount": 17455.28,
+    "insurance_covered": 10610.15,
+    "patient_due": 6845.13,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9992-ey89"
+  },
+  {
+    "id": "2b4b9746-b6a9-4723-a495-51cc214dd777",
+    "patient_id": "P0356",
+    "invoice_date": "2026-03-02",
+    "services": [
+      "Medication",
+      "Imaging",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 30418.28,
+    "insurance_covered": 13669.26,
+    "patient_due": 16749.02,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5742-MT48"
+  },
+  {
+    "id": "ac56805e-0b76-444f-8157-337cfe52533d",
+    "patient_id": "P0483",
+    "invoice_date": "2026-02-15",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 13010.68,
+    "insurance_covered": 6156.25,
+    "patient_due": 6854.43,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9282-nu90"
+  },
+  {
+    "id": "39f7f295-19a4-4deb-aff5-ad7b6c5001af",
+    "patient_id": "P0075",
+    "invoice_date": "2026-03-01",
+    "services": [
+      "ICU Stay",
+      "Consultation",
+      "Lab Tests",
+      "Physiotherapy"
+    ],
+    "total_amount": 23354.0,
+    "insurance_covered": 17892.42,
+    "patient_due": 5461.58,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1589-lf94"
+  },
+  {
+    "id": "cc131332-e28f-4e2b-bffb-c5289d06d409",
+    "patient_id": "P0459",
+    "invoice_date": "2026-03-05",
+    "services": [
+      "Consultation",
+      "ICU Stay"
+    ],
+    "total_amount": 44769.7,
+    "insurance_covered": 30592.22,
+    "patient_due": 14177.48,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-3011-sW63"
+  },
+  {
+    "id": "bc0894c7-36b4-4fc8-be05-1f52ffa2ef1e",
+    "patient_id": "P0088",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Emergency Care",
+      "Lab Tests",
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 16322.18,
+    "insurance_covered": 559.53,
+    "patient_due": 15762.65,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-3602-Pu09"
+  },
+  {
+    "id": "ee8a16a7-0fa2-43f7-96ed-098c30eb9987",
+    "patient_id": "P0204",
+    "invoice_date": "2026-03-24",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 46304.13,
+    "insurance_covered": 41340.84,
+    "patient_due": 4963.29,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2670-kk43"
+  },
+  {
+    "id": "7be610da-2437-4d38-990e-b8d4eecb6b7b",
+    "patient_id": "P0484",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Imaging",
+      "Consultation",
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 6787.53,
+    "insurance_covered": 4188.28,
+    "patient_due": 2599.25,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9399-TH49"
+  },
+  {
+    "id": "1aa110da-f46f-4ff7-a27c-f0438f2f727b",
+    "patient_id": "P0105",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 21544.75,
+    "insurance_covered": 2879.85,
+    "patient_due": 18664.9,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9506-BC88"
+  },
+  {
+    "id": "c9f01e7c-3c6c-40c4-9d7f-29e2d51bf580",
+    "patient_id": "P0136",
+    "invoice_date": "2026-02-23",
+    "services": [
+      "ICU Stay",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 49906.01,
+    "insurance_covered": 41916.36,
+    "patient_due": 7989.65,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8109-Fm09"
+  },
+  {
+    "id": "be3f4335-07e6-4d0e-8489-ed14f17f0804",
+    "patient_id": "P0302",
+    "invoice_date": "2026-02-16",
+    "services": [
+      "Consultation",
+      "Surgery",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 49139.14,
+    "insurance_covered": 6363.84,
+    "patient_due": 42775.3,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-8409-vz89"
+  },
+  {
+    "id": "4c8ec9b4-7122-441b-96be-c2173bbf7f97",
+    "patient_id": "P0338",
+    "invoice_date": "2026-03-11",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 24850.26,
+    "insurance_covered": 20034.2,
+    "patient_due": 4816.06,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3673-Em47"
+  },
+  {
+    "id": "e4a98fb2-81cb-4d05-8966-3cf72ef75b93",
+    "patient_id": "P0332",
+    "invoice_date": "2026-02-02",
+    "services": [
+      "Medication",
+      "Consultation"
+    ],
+    "total_amount": 33920.34,
+    "insurance_covered": 13267.66,
+    "patient_due": 20652.68,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-6749-Qd51"
+  },
+  {
+    "id": "cc62d533-f88c-499f-a4e4-526a580706a8",
+    "patient_id": "P0066",
+    "invoice_date": "2026-03-30",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 26076.36,
+    "insurance_covered": 905.93,
+    "patient_due": 25170.43,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-6737-XJ14"
+  },
+  {
+    "id": "b6932ebe-3d7a-4e00-80cb-e4cc837a7b8f",
+    "patient_id": "P0472",
+    "invoice_date": "2026-03-29",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 30770.1,
+    "insurance_covered": 23808.18,
+    "patient_due": 6961.92,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7843-sT02"
+  },
+  {
+    "id": "fca8022e-8220-4b1e-87d7-5e51ff7714ae",
+    "patient_id": "P0006",
+    "invoice_date": "2026-02-11",
+    "services": [
+      "Emergency Care",
+      "Lab Tests",
+      "Physiotherapy",
+      "Imaging"
+    ],
+    "total_amount": 638.28,
+    "insurance_covered": 91.89,
+    "patient_due": 546.39,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1990-eH85"
+  },
+  {
+    "id": "6b554aec-8e22-4941-a9f7-3753848bf0e7",
+    "patient_id": "P0410",
+    "invoice_date": "2026-02-01",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 26140.51,
+    "insurance_covered": 13197.5,
+    "patient_due": 12943.01,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1215-mr96"
+  },
+  {
+    "id": "399b32fe-bac3-4efb-9895-8a1100a1a1fd",
+    "patient_id": "P0451",
+    "invoice_date": "2026-03-23",
+    "services": [
+      "Lab Tests",
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 17495.94,
+    "insurance_covered": 439.87,
+    "patient_due": 17056.07,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3480-wH46"
+  },
+  {
+    "id": "218bf0aa-b52f-4251-9401-84b2cea50aa7",
+    "patient_id": "P0170",
+    "invoice_date": "2026-04-05",
+    "services": [
+      "Emergency Care",
+      "Lab Tests",
+      "Imaging",
+      "Consultation"
+    ],
+    "total_amount": 37308.2,
+    "insurance_covered": 8156.79,
+    "patient_due": 29151.41,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6158-Xb49"
+  },
+  {
+    "id": "1ec94ba1-c96f-47ff-8b8d-bf7d49b1d276",
+    "patient_id": "P0448",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Consultation",
+      "Physiotherapy",
+      "Surgery"
+    ],
+    "total_amount": 32406.58,
+    "insurance_covered": 16308.03,
+    "patient_due": 16098.55,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2198-eE27"
+  },
+  {
+    "id": "6f62b8a8-1a62-4d8d-972c-9261dfc48d19",
+    "patient_id": "P0405",
+    "invoice_date": "2026-01-24",
+    "services": [
+      "Emergency Care",
+      "Lab Tests",
+      "Medication",
+      "Physiotherapy"
+    ],
+    "total_amount": 21826.49,
+    "insurance_covered": 11595.55,
+    "patient_due": 10230.94,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9484-xB48"
+  },
+  {
+    "id": "55d5a298-3ebe-43da-8740-f14979d6cf78",
+    "patient_id": "P0321",
+    "invoice_date": "2026-02-06",
+    "services": [
+      "Surgery",
+      "Physiotherapy",
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 34904.42,
+    "insurance_covered": 17976.47,
+    "patient_due": 16927.95,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1674-mu96"
+  },
+  {
+    "id": "865ae80f-de6c-47a7-939b-c7289f8f10fa",
+    "patient_id": "P0468",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Emergency Care",
+      "Surgery"
+    ],
+    "total_amount": 28097.51,
+    "insurance_covered": 11027.43,
+    "patient_due": 17070.08,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4151-ZL58"
+  },
+  {
+    "id": "f8d14dfa-f74e-419b-8789-3b8d08c4c8e9",
+    "patient_id": "P0107",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Imaging",
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 21786.71,
+    "insurance_covered": 9626.88,
+    "patient_due": 12159.83,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-0087-cf36"
+  },
+  {
+    "id": "eb7b3c0d-8ddb-477d-9c80-645c64673ddb",
+    "patient_id": "P0160",
+    "invoice_date": "2026-01-20",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 22877.86,
+    "insurance_covered": 9039.55,
+    "patient_due": 13838.31,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-0884-pY52"
+  },
+  {
+    "id": "d588bb02-9674-4e4c-92c5-a9ee12b39e78",
+    "patient_id": "P0219",
+    "invoice_date": "2026-02-04",
+    "services": [
+      "ICU Stay",
+      "Medication"
+    ],
+    "total_amount": 10913.32,
+    "insurance_covered": 7119.35,
+    "patient_due": 3793.97,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-0290-tO40"
+  },
+  {
+    "id": "f06d7c53-630a-4c08-9547-f930f65a808a",
+    "patient_id": "P0394",
+    "invoice_date": "2026-02-02",
+    "services": [
+      "Lab Tests",
+      "ICU Stay",
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 7081.15,
+    "insurance_covered": 5791.24,
+    "patient_due": 1289.91,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6217-Ko06"
+  },
+  {
+    "id": "ec97668a-a6ef-4df9-836f-fe4b4dffa6cf",
+    "patient_id": "P0373",
+    "invoice_date": "2026-04-12",
+    "services": [
+      "Medication",
+      "Surgery",
+      "ICU Stay"
+    ],
+    "total_amount": 31429.89,
+    "insurance_covered": 1383.25,
+    "patient_due": 30046.64,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7850-ki50"
+  },
+  {
+    "id": "2fac1d73-7675-41cb-9537-905b430dd4e9",
+    "patient_id": "P0457",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 33120.44,
+    "insurance_covered": 10776.16,
+    "patient_due": 22344.28,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1129-qS47"
+  },
+  {
+    "id": "4f8a3aca-e0ab-49ef-89ae-de228599219e",
+    "patient_id": "P0225",
+    "invoice_date": "2026-02-18",
+    "services": [
+      "ICU Stay",
+      "Physiotherapy"
+    ],
+    "total_amount": 46523.36,
+    "insurance_covered": 39194.44,
+    "patient_due": 7328.92,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-0838-nN37"
+  },
+  {
+    "id": "77b8d1df-7196-4e48-b727-39465bb29efd",
+    "patient_id": "P0092",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 42373.45,
+    "insurance_covered": 21655.55,
+    "patient_due": 20717.9,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9322-TX40"
+  },
+  {
+    "id": "d96c4a09-78a1-41f8-8e56-b3230bf27cdb",
+    "patient_id": "P0203",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "Medication",
+      "Physiotherapy"
+    ],
+    "total_amount": 45999.3,
+    "insurance_covered": 26901.65,
+    "patient_due": 19097.65,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3111-rC38"
+  },
+  {
+    "id": "a8b7445e-f151-448c-8655-e081fa9b04bf",
+    "patient_id": "P0419",
+    "invoice_date": "2026-03-28",
+    "services": [
+      "Imaging",
+      "Surgery",
+      "ICU Stay",
+      "Consultation"
+    ],
+    "total_amount": 43818.89,
+    "insurance_covered": 6312.02,
+    "patient_due": 37506.87,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-8342-CA93"
+  },
+  {
+    "id": "113aa1b8-5644-4d19-936a-4e2ed4891782",
+    "patient_id": "P0418",
+    "invoice_date": "2026-04-13",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 45256.93,
+    "insurance_covered": 26947.41,
+    "patient_due": 18309.52,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7689-Df22"
+  },
+  {
+    "id": "c7dcc538-aaab-4357-99ea-01a3ec64472d",
+    "patient_id": "P0250",
+    "invoice_date": "2026-03-21",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 15512.06,
+    "insurance_covered": 13930.33,
+    "patient_due": 1581.73,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-2719-AH36"
+  },
+  {
+    "id": "ff732a90-3925-4ad9-abb4-576291af22f8",
+    "patient_id": "P0005",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Medication",
+      "Emergency Care"
+    ],
+    "total_amount": 34500.76,
+    "insurance_covered": 28206.94,
+    "patient_due": 6293.82,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7353-ja53"
+  },
+  {
+    "id": "6cfd3c83-dff9-48b9-bc89-544db3b2d105",
+    "patient_id": "P0353",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 776.48,
+    "insurance_covered": 385.99,
+    "patient_due": 390.49,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5867-hl66"
+  },
+  {
+    "id": "90f92d3f-eec1-4cb5-8cc9-a04cb21ea329",
+    "patient_id": "P0116",
+    "invoice_date": "2026-03-12",
+    "services": [
+      "Physiotherapy",
+      "Surgery"
+    ],
+    "total_amount": 35770.36,
+    "insurance_covered": 442.24,
+    "patient_due": 35328.12,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3413-BJ05"
+  },
+  {
+    "id": "88f60fbb-9dc2-4070-84db-5c90249fb566",
+    "patient_id": "P0416",
+    "invoice_date": "2026-02-18",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 38246.68,
+    "insurance_covered": 22424.16,
+    "patient_due": 15822.52,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-9964-XL31"
+  },
+  {
+    "id": "d1173d9c-70f6-4567-915f-4f6f74bb429b",
+    "patient_id": "P0349",
+    "invoice_date": "2026-03-22",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Lab Tests",
+      "Physiotherapy"
+    ],
+    "total_amount": 14100.6,
+    "insurance_covered": 8743.08,
+    "patient_due": 5357.52,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4173-Kp79"
+  },
+  {
+    "id": "75148057-9554-46fc-b829-0e4b0cc9d09f",
+    "patient_id": "P0336",
+    "invoice_date": "2026-02-21",
+    "services": [
+      "ICU Stay",
+      "Lab Tests",
+      "Emergency Care",
+      "Imaging"
+    ],
+    "total_amount": 6979.6,
+    "insurance_covered": 5176.31,
+    "patient_due": 1803.29,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5974-QV29"
+  },
+  {
+    "id": "513e29a0-a6bf-4d13-b61e-d50d7a226909",
+    "patient_id": "P0314",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 43378.14,
+    "insurance_covered": 18953.18,
+    "patient_due": 24424.96,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3007-OB85"
+  },
+  {
+    "id": "eaa456dd-e85a-4bfb-9bbe-2a4094e97f01",
+    "patient_id": "P0260",
+    "invoice_date": "2026-02-17",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 25618.39,
+    "insurance_covered": 9269.99,
+    "patient_due": 16348.4,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6462-Gu18"
+  },
+  {
+    "id": "20c27bbe-2ad1-4270-842c-b49b97725917",
+    "patient_id": "P0062",
+    "invoice_date": "2026-01-27",
+    "services": [
+      "Emergency Care",
+      "Medication"
+    ],
+    "total_amount": 17594.03,
+    "insurance_covered": 13822.02,
+    "patient_due": 3772.01,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1874-UL94"
+  },
+  {
+    "id": "e27547fb-2406-42c7-99f3-ffc899dc32cf",
+    "patient_id": "P0168",
+    "invoice_date": "2026-02-13",
+    "services": [
+      "Medication",
+      "Emergency Care",
+      "Consultation"
+    ],
+    "total_amount": 15591.22,
+    "insurance_covered": 5652.83,
+    "patient_due": 9938.39,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-9714-JT79"
+  },
+  {
+    "id": "1dcb1847-24d0-436c-82c1-e5befd4a5c27",
+    "patient_id": "P0406",
+    "invoice_date": "2026-01-20",
+    "services": [
+      "ICU Stay",
+      "Consultation",
+      "Medication"
+    ],
+    "total_amount": 15345.86,
+    "insurance_covered": 9070.04,
+    "patient_due": 6275.82,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2162-bR73"
+  },
+  {
+    "id": "43733e6a-ac42-46cc-9204-48e1ff0750ca",
+    "patient_id": "P0102",
+    "invoice_date": "2026-03-16",
+    "services": [
+      "Lab Tests",
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 40803.81,
+    "insurance_covered": 6034.98,
+    "patient_due": 34768.83,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1866-kS60"
+  },
+  {
+    "id": "9eb9a2ed-70f7-4bd6-922a-009145f84c3d",
+    "patient_id": "P0059",
+    "invoice_date": "2026-03-23",
+    "services": [
+      "Lab Tests",
+      "Emergency Care",
+      "Physiotherapy"
+    ],
+    "total_amount": 13109.75,
+    "insurance_covered": 1228.34,
+    "patient_due": 11881.41,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1872-Cw44"
+  },
+  {
+    "id": "2053593c-35e9-4132-841f-14337827886d",
+    "patient_id": "P0386",
+    "invoice_date": "2026-02-06",
+    "services": [
+      "Medication",
+      "ICU Stay",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 8429.11,
+    "insurance_covered": 3086.68,
+    "patient_due": 5342.43,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2461-oc46"
+  },
+  {
+    "id": "69ff02f3-eeff-4f41-9794-ac69f59bcd83",
+    "patient_id": "P0146",
+    "invoice_date": "2026-02-21",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 38905.88,
+    "insurance_covered": 18964.91,
+    "patient_due": 19940.97,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1776-yB58"
+  },
+  {
+    "id": "5061da75-6104-4772-9810-46497f8830dc",
+    "patient_id": "P0452",
+    "invoice_date": "2026-04-12",
+    "services": [
+      "Emergency Care",
+      "Surgery"
+    ],
+    "total_amount": 3137.18,
+    "insurance_covered": 1764.91,
+    "patient_due": 1372.27,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-4431-mF35"
+  },
+  {
+    "id": "8f95e6ed-3abb-4361-825d-35d54cdbee35",
+    "patient_id": "P0004",
+    "invoice_date": "2026-03-12",
+    "services": [
+      "Medication",
+      "ICU Stay",
+      "Physiotherapy",
+      "Emergency Care"
+    ],
+    "total_amount": 39867.56,
+    "insurance_covered": 14117.94,
+    "patient_due": 25749.62,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3768-Eu20"
+  },
+  {
+    "id": "1fa56b71-01a7-4b31-83f5-392c27d26b3f",
+    "patient_id": "P0198",
+    "invoice_date": "2026-04-05",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 12628.12,
+    "insurance_covered": 8682.39,
+    "patient_due": 3945.73,
+    "status": "Denied",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-9682-GZ28"
+  },
+  {
+    "id": "5c9ead5f-3a05-4442-9af7-e01e897bb5d3",
+    "patient_id": "P0216",
+    "invoice_date": "2026-04-05",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 1683.36,
+    "insurance_covered": 1235.64,
+    "patient_due": 447.72,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-8797-eD71"
+  },
+  {
+    "id": "2de14aca-1e78-45f6-a6f5-e3e3643907e9",
+    "patient_id": "P0109",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Consultation",
+      "ICU Stay"
+    ],
+    "total_amount": 40310.85,
+    "insurance_covered": 32215.92,
+    "patient_due": 8094.93,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5377-bD92"
+  },
+  {
+    "id": "5d3eeae2-7acc-45b6-b0fc-ea11ccc0367e",
+    "patient_id": "P0249",
+    "invoice_date": "2026-03-25",
+    "services": [
+      "Imaging",
+      "Consultation"
+    ],
+    "total_amount": 4929.26,
+    "insurance_covered": 478.05,
+    "patient_due": 4451.21,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5265-tB50"
+  },
+  {
+    "id": "0f79d189-627e-4777-8f46-661e9049cc09",
+    "patient_id": "P0207",
+    "invoice_date": "2026-03-07",
+    "services": [
+      "Physiotherapy",
+      "Imaging"
+    ],
+    "total_amount": 43701.26,
+    "insurance_covered": 18692.62,
+    "patient_due": 25008.64,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6377-bw85"
+  },
+  {
+    "id": "9bbfc149-1daf-45ce-8fca-abf71fc35cf1",
+    "patient_id": "P0130",
+    "invoice_date": "2026-04-04",
+    "services": [
+      "Medication",
+      "Surgery"
+    ],
+    "total_amount": 19920.76,
+    "insurance_covered": 10278.4,
+    "patient_due": 9642.36,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-3074-Qi44"
+  },
+  {
+    "id": "e8899f92-fc62-422b-9793-7395d3ce04fd",
+    "patient_id": "P0028",
+    "invoice_date": "2026-02-12",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 3399.86,
+    "insurance_covered": 1969.69,
+    "patient_due": 1430.17,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5660-Lk44"
+  },
+  {
+    "id": "b6f08032-66ab-41eb-8fe4-9b8cc2988ce5",
+    "patient_id": "P0371",
+    "invoice_date": "2026-01-31",
+    "services": [
+      "Emergency Care",
+      "Physiotherapy",
+      "Medication",
+      "Surgery"
+    ],
+    "total_amount": 47281.62,
+    "insurance_covered": 28754.22,
+    "patient_due": 18527.4,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1279-Qh64"
+  },
+  {
+    "id": "1dc5cc56-1fbe-4b94-9a63-c0941e296d8f",
+    "patient_id": "P0264",
+    "invoice_date": "2026-01-22",
+    "services": [
+      "Emergency Care",
+      "Medication",
+      "ICU Stay",
+      "Surgery"
+    ],
+    "total_amount": 23494.49,
+    "insurance_covered": 20317.87,
+    "patient_due": 3176.62,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7616-Jq73"
+  },
+  {
+    "id": "86aee023-d1ce-437b-b717-99d0ac9c8f93",
+    "patient_id": "P0257",
+    "invoice_date": "2026-03-11",
+    "services": [
+      "ICU Stay",
+      "Medication",
+      "Physiotherapy",
+      "Consultation"
+    ],
+    "total_amount": 34581.56,
+    "insurance_covered": 1772.8,
+    "patient_due": 32808.76,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6838-aG77"
+  },
+  {
+    "id": "72eb99f0-ca7b-4c71-a5fa-16c431147073",
+    "patient_id": "P0093",
+    "invoice_date": "2026-04-03",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 33667.3,
+    "insurance_covered": 1808.82,
+    "patient_due": 31858.48,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9830-fQ23"
+  },
+  {
+    "id": "6e3941e2-b9e2-4043-acc9-ee0086507390",
+    "patient_id": "P0057",
+    "invoice_date": "2026-04-07",
+    "services": [
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 15707.88,
+    "insurance_covered": 8703.97,
+    "patient_due": 7003.91,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7646-rL33"
+  },
+  {
+    "id": "c8de8a10-079e-4170-919a-37b0b2607fea",
+    "patient_id": "P0315",
+    "invoice_date": "2026-03-21",
+    "services": [
+      "Imaging",
+      "Surgery",
+      "Emergency Care"
+    ],
+    "total_amount": 11172.99,
+    "insurance_covered": 384.02,
+    "patient_due": 10788.97,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6131-Xy81"
+  },
+  {
+    "id": "61560747-8a1f-4c01-98b2-938c7e2c71cd",
+    "patient_id": "P0236",
+    "invoice_date": "2026-02-14",
+    "services": [
+      "Surgery",
+      "Medication",
+      "Physiotherapy",
+      "Lab Tests"
+    ],
+    "total_amount": 31088.71,
+    "insurance_covered": 7998.24,
+    "patient_due": 23090.47,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6923-YN47"
+  },
+  {
+    "id": "0cd23212-f012-4772-b47b-fafcca5a9922",
+    "patient_id": "P0213",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Medication",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 26881.73,
+    "insurance_covered": 6318.04,
+    "patient_due": 20563.69,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4165-Et23"
+  },
+  {
+    "id": "f4fbce40-6ff3-4036-8917-d8d8093b5120",
+    "patient_id": "P0167",
+    "invoice_date": "2026-03-06",
+    "services": [
+      "Consultation",
+      "ICU Stay",
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 34478.23,
+    "insurance_covered": 27793.98,
+    "patient_due": 6684.25,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7110-IJ68"
+  },
+  {
+    "id": "5df89422-2bf0-4554-bb0a-76ef0e22021c",
+    "patient_id": "P0095",
+    "invoice_date": "2026-02-23",
+    "services": [
+      "ICU Stay",
+      "Consultation"
+    ],
+    "total_amount": 4784.96,
+    "insurance_covered": 3386.25,
+    "patient_due": 1398.71,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4080-NS57"
+  },
+  {
+    "id": "bf9d1d59-bde9-42db-9929-205b3f5bf061",
+    "patient_id": "P0110",
+    "invoice_date": "2026-04-06",
+    "services": [
+      "Medication",
+      "Physiotherapy"
+    ],
+    "total_amount": 8226.71,
+    "insurance_covered": 2438.96,
+    "patient_due": 5787.75,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7978-Df94"
+  },
+  {
+    "id": "a62ff81c-79c9-4bae-b098-73c41ab7b88b",
+    "patient_id": "P0286",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 18189.58,
+    "insurance_covered": 3377.42,
+    "patient_due": 14812.16,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3163-qH98"
+  },
+  {
+    "id": "3e7fd7b1-cbaf-41e7-b92c-39cc6f9dcfa2",
+    "patient_id": "P0025",
+    "invoice_date": "2026-03-06",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 4224.1,
+    "insurance_covered": 2921.55,
+    "patient_due": 1302.55,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5241-uV15"
+  },
+  {
+    "id": "0d1564bd-9f94-45af-acd8-4410de71c537",
+    "patient_id": "P0420",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "Lab Tests",
+      "Medication",
+      "Surgery"
+    ],
+    "total_amount": 39784.56,
+    "insurance_covered": 35692.72,
+    "patient_due": 4091.84,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4632-kY68"
+  },
+  {
+    "id": "aa549b25-add1-42fe-acab-c7077e68ff3f",
+    "patient_id": "P0343",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Physiotherapy",
+      "ICU Stay"
+    ],
+    "total_amount": 46762.91,
+    "insurance_covered": 18292.63,
+    "patient_due": 28470.28,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0479-qB69"
+  },
+  {
+    "id": "645d3b16-0556-483f-b685-a0ce0143eb0e",
+    "patient_id": "P0490",
+    "invoice_date": "2026-02-28",
+    "services": [
+      "ICU Stay",
+      "Imaging"
+    ],
+    "total_amount": 7102.71,
+    "insurance_covered": 68.4,
+    "patient_due": 7034.31,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8502-gP54"
+  },
+  {
+    "id": "eca8efc4-e55d-43a5-ace4-c4d8e5487bf6",
+    "patient_id": "P0045",
+    "invoice_date": "2026-01-28",
+    "services": [
+      "Consultation",
+      "Imaging",
+      "Physiotherapy"
+    ],
+    "total_amount": 26810.12,
+    "insurance_covered": 20764.7,
+    "patient_due": 6045.42,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-5670-wb38"
+  },
+  {
+    "id": "6dc69236-3b73-450c-bab6-a16cf32b767f",
+    "patient_id": "P0103",
+    "invoice_date": "2026-03-26",
+    "services": [
+      "Imaging",
+      "ICU Stay",
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 13761.24,
+    "insurance_covered": 2463.91,
+    "patient_due": 11297.33,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-4121-iM23"
+  },
+  {
+    "id": "35e1d74e-e624-4031-96c3-4c717dfa882e",
+    "patient_id": "P0284",
+    "invoice_date": "2026-02-04",
+    "services": [
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 22228.19,
+    "insurance_covered": 17875.46,
+    "patient_due": 4352.73,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-0139-vN51"
+  },
+  {
+    "id": "3c1dfd0a-52fd-419f-ac54-c9620b5e1f0b",
+    "patient_id": "P0297",
+    "invoice_date": "2026-03-29",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 22857.85,
+    "insurance_covered": 14867.7,
+    "patient_due": 7990.15,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-8090-bN40"
+  },
+  {
+    "id": "10419b1d-dfc0-4273-a751-a3fc7ec58d88",
+    "patient_id": "P0326",
+    "invoice_date": "2026-03-31",
+    "services": [
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 23395.05,
+    "insurance_covered": 7852.85,
+    "patient_due": 15542.2,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7697-JV28"
+  },
+  {
+    "id": "3528cda6-60fe-47b8-95c5-2ef5e35bd4a1",
+    "patient_id": "P0439",
+    "invoice_date": "2026-04-18",
+    "services": [
+      "ICU Stay",
+      "Medication",
+      "Surgery"
+    ],
+    "total_amount": 22325.15,
+    "insurance_covered": 15439.19,
+    "patient_due": 6885.96,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6157-vY27"
+  },
+  {
+    "id": "525daae3-9a5d-4665-9704-0621907ae71e",
+    "patient_id": "P0479",
+    "invoice_date": "2026-02-02",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 37843.1,
+    "insurance_covered": 14705.16,
+    "patient_due": 23137.94,
+    "status": "Denied",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3292-rY70"
+  },
+  {
+    "id": "70e06619-6166-405e-8611-845e4796f370",
+    "patient_id": "P0101",
+    "invoice_date": "2026-01-20",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 13747.06,
+    "insurance_covered": 1721.33,
+    "patient_due": 12025.73,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-1843-HP29"
+  },
+  {
+    "id": "53d36e04-d0a9-48d9-947a-c8c7a675fa89",
+    "patient_id": "P0098",
+    "invoice_date": "2026-04-10",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 567.8,
+    "insurance_covered": 57.88,
+    "patient_due": 509.92,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1232-KK20"
+  },
+  {
+    "id": "ec502fa3-0aab-42dd-be80-ecb7d7cea2c6",
+    "patient_id": "P0485",
+    "invoice_date": "2026-03-16",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 8650.44,
+    "insurance_covered": 5371.44,
+    "patient_due": 3279.0,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9646-pu98"
+  },
+  {
+    "id": "411b8af6-d148-4de4-bb34-1c5f4b75ffcb",
+    "patient_id": "P0259",
+    "invoice_date": "2026-02-04",
+    "services": [
+      "Medication",
+      "ICU Stay"
+    ],
+    "total_amount": 40986.84,
+    "insurance_covered": 27184.57,
+    "patient_due": 13802.27,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-0944-Uh28"
+  },
+  {
+    "id": "5d90dc86-6676-4361-a152-88f831d015ad",
+    "patient_id": "P0309",
+    "invoice_date": "2026-03-16",
+    "services": [
+      "Surgery",
+      "Medication"
+    ],
+    "total_amount": 36300.02,
+    "insurance_covered": 32484.47,
+    "patient_due": 3815.55,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3383-DC01"
+  },
+  {
+    "id": "130fd2fa-4d1c-45d6-8de6-021f22ef91a8",
+    "patient_id": "P0488",
+    "invoice_date": "2026-02-08",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 48148.59,
+    "insurance_covered": 11650.15,
+    "patient_due": 36498.44,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9261-oC83"
+  },
+  {
+    "id": "917bbc73-3b16-4ddd-aafa-1a87bd5efa37",
+    "patient_id": "P0118",
+    "invoice_date": "2026-02-25",
+    "services": [
+      "Physiotherapy",
+      "Emergency Care",
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 7682.49,
+    "insurance_covered": 1059.94,
+    "patient_due": 6622.55,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1640-Gs42"
+  },
+  {
+    "id": "7068e8c4-2584-409c-8d2b-a54f71db68b1",
+    "patient_id": "P0068",
+    "invoice_date": "2026-04-03",
+    "services": [
+      "Imaging",
+      "Medication",
+      "Emergency Care",
+      "ICU Stay"
+    ],
+    "total_amount": 44832.53,
+    "insurance_covered": 4129.62,
+    "patient_due": 40702.91,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-2668-sM15"
+  },
+  {
+    "id": "09ab5bbd-e195-45df-b20a-9996c4d1d905",
+    "patient_id": "P0478",
+    "invoice_date": "2026-02-18",
+    "services": [
+      "Surgery",
+      "Lab Tests",
+      "Emergency Care"
+    ],
+    "total_amount": 17337.14,
+    "insurance_covered": 8275.22,
+    "patient_due": 9061.92,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-8337-tX74"
+  },
+  {
+    "id": "98fd3652-dc72-45df-b605-fca47e519ce8",
+    "patient_id": "P0142",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "ICU Stay",
+      "Surgery",
+      "Physiotherapy",
+      "Lab Tests"
+    ],
+    "total_amount": 30865.8,
+    "insurance_covered": 16548.99,
+    "patient_due": 14316.81,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-1102-di87"
+  },
+  {
+    "id": "d5a74650-dd41-4de1-b010-7db7cd5842fc",
+    "patient_id": "P0195",
+    "invoice_date": "2026-02-19",
+    "services": [
+      "Consultation",
+      "Physiotherapy"
+    ],
+    "total_amount": 39427.18,
+    "insurance_covered": 20286.23,
+    "patient_due": 19140.95,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-1676-Gh79"
+  },
+  {
+    "id": "f152d859-f76f-42ee-b87a-00893498cde7",
+    "patient_id": "P0240",
+    "invoice_date": "2026-02-25",
+    "services": [
+      "Medication",
+      "ICU Stay",
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 42626.8,
+    "insurance_covered": 3246.76,
+    "patient_due": 39380.04,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-1719-ww80"
+  },
+  {
+    "id": "30383f34-b8ea-4e1f-8e80-696ac5050db3",
+    "patient_id": "P0166",
+    "invoice_date": "2026-03-18",
+    "services": [
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 43018.79,
+    "insurance_covered": 22843.1,
+    "patient_due": 20175.69,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-8082-lO82"
+  },
+  {
+    "id": "e79da32b-22c3-47ab-b217-67f7f361cfa4",
+    "patient_id": "P0100",
+    "invoice_date": "2026-04-07",
+    "services": [
+      "Medication",
+      "Consultation"
+    ],
+    "total_amount": 11535.16,
+    "insurance_covered": 10150.58,
+    "patient_due": 1384.58,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3827-hh38"
+  },
+  {
+    "id": "0e5dc40a-2766-4544-b4b3-43a85af1afa7",
+    "patient_id": "P0081",
+    "invoice_date": "2026-03-06",
+    "services": [
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 47016.85,
+    "insurance_covered": 35787.03,
+    "patient_due": 11229.82,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3050-Es82"
+  },
+  {
+    "id": "dc6a569d-bd8f-4dfe-9511-9792bc8f34d1",
+    "patient_id": "P0280",
+    "invoice_date": "2026-03-05",
+    "services": [
+      "ICU Stay",
+      "Imaging"
+    ],
+    "total_amount": 45624.01,
+    "insurance_covered": 15691.35,
+    "patient_due": 29932.66,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6269-HH26"
+  },
+  {
+    "id": "9ea8b236-e1a3-479e-8be4-1caff4b06186",
+    "patient_id": "P0383",
+    "invoice_date": "2026-02-24",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 11776.34,
+    "insurance_covered": 1938.54,
+    "patient_due": 9837.8,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9127-yi75"
+  },
+  {
+    "id": "f459c9d6-c82f-4f41-a412-648c9f3b907f",
+    "patient_id": "P0473",
+    "invoice_date": "2026-01-29",
+    "services": [
+      "Surgery",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 43751.12,
+    "insurance_covered": 32549.44,
+    "patient_due": 11201.68,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-4744-Uq04"
+  },
+  {
+    "id": "744b9573-67cd-4f43-b88e-47796e944169",
+    "patient_id": "P0127",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Imaging",
+      "Consultation"
+    ],
+    "total_amount": 49056.45,
+    "insurance_covered": 37451.01,
+    "patient_due": 11605.44,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-6694-oN15"
+  },
+  {
+    "id": "aef191b6-9949-4592-b58b-52c763e984b9",
+    "patient_id": "P0049",
+    "invoice_date": "2026-04-14",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 31802.11,
+    "insurance_covered": 4072.37,
+    "patient_due": 27729.74,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6817-nT24"
+  },
+  {
+    "id": "2ecebfac-9641-4fa5-9211-350ec0386092",
+    "patient_id": "P0193",
+    "invoice_date": "2026-03-10",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 8659.95,
+    "insurance_covered": 3691.99,
+    "patient_due": 4967.96,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8288-QM52"
+  },
+  {
+    "id": "7ddc6f40-0928-44d5-b9e9-6736a1a9aab1",
+    "patient_id": "P0355",
+    "invoice_date": "2026-01-21",
+    "services": [
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 38505.88,
+    "insurance_covered": 6004.91,
+    "patient_due": 32500.97,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-7607-rU45"
+  },
+  {
+    "id": "3267c284-8515-47b7-b5b6-3ea9c80cf149",
+    "patient_id": "P0470",
+    "invoice_date": "2026-03-14",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Medication",
+      "ICU Stay"
+    ],
+    "total_amount": 45818.12,
+    "insurance_covered": 28197.01,
+    "patient_due": 17621.11,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6486-PC30"
+  },
+  {
+    "id": "229dcdc9-d75d-4c3a-a8c7-a5fec5ce63df",
+    "patient_id": "P0269",
+    "invoice_date": "2026-01-26",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 15959.3,
+    "insurance_covered": 12722.49,
+    "patient_due": 3236.81,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5679-KW46"
+  },
+  {
+    "id": "438c0806-95ea-4fae-b938-7184d42da1b5",
+    "patient_id": "P0163",
+    "invoice_date": "2026-04-04",
+    "services": [
+      "Emergency Care",
+      "Surgery",
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 30132.2,
+    "insurance_covered": 19882.51,
+    "patient_due": 10249.69,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1449-AZ08"
+  },
+  {
+    "id": "36fd0c73-cc4e-40c1-a326-213ed6074b2b",
+    "patient_id": "P0301",
+    "invoice_date": "2026-03-22",
+    "services": [
+      "Medication",
+      "Lab Tests",
+      "Imaging"
+    ],
+    "total_amount": 19579.39,
+    "insurance_covered": 6934.93,
+    "patient_due": 12644.46,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2994-mS35"
+  },
+  {
+    "id": "f5af327e-9670-440c-b4ed-1efc54aac017",
+    "patient_id": "P0379",
+    "invoice_date": "2026-04-03",
+    "services": [
+      "ICU Stay",
+      "Medication"
+    ],
+    "total_amount": 1124.57,
+    "insurance_covered": 544.42,
+    "patient_due": 580.15,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-3126-SX32"
+  },
+  {
+    "id": "3be49341-c703-486c-a130-19cc6d7de057",
+    "patient_id": "P0456",
+    "invoice_date": "2026-03-21",
+    "services": [
+      "Medication",
+      "Physiotherapy",
+      "Emergency Care",
+      "Imaging"
+    ],
+    "total_amount": 38159.44,
+    "insurance_covered": 33272.82,
+    "patient_due": 4886.62,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3740-gk52"
+  },
+  {
+    "id": "c133dd35-fa86-459f-952d-b8669c37662c",
+    "patient_id": "P0390",
+    "invoice_date": "2026-03-12",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 44665.23,
+    "insurance_covered": 3496.93,
+    "patient_due": 41168.3,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1555-Hb67"
+  },
+  {
+    "id": "e882cd75-7ad1-49d3-8afc-75bb226582e0",
+    "patient_id": "P0486",
+    "invoice_date": "2026-02-23",
+    "services": [
+      "Surgery",
+      "Imaging"
+    ],
+    "total_amount": 49035.75,
+    "insurance_covered": 6596.91,
+    "patient_due": 42438.84,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-8253-jd14"
+  },
+  {
+    "id": "7a7cf5bc-0432-49ba-b1a2-59202e0345c7",
+    "patient_id": "P0272",
+    "invoice_date": "2026-04-01",
+    "services": [
+      "Physiotherapy",
+      "Imaging",
+      "Lab Tests",
+      "Medication"
+    ],
+    "total_amount": 2535.16,
+    "insurance_covered": 1708.79,
+    "patient_due": 826.37,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2840-Jt93"
+  },
+  {
+    "id": "34de12f6-f2d6-42f2-a59d-0e5a0747eae8",
+    "patient_id": "P0351",
+    "invoice_date": "2026-03-29",
+    "services": [
+      "Surgery",
+      "Medication",
+      "Lab Tests",
+      "Consultation"
+    ],
+    "total_amount": 45341.38,
+    "insurance_covered": 38758.02,
+    "patient_due": 6583.36,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8281-uF36"
+  },
+  {
+    "id": "e73aaee9-fda3-4b2a-afe8-ba4a941e0516",
+    "patient_id": "P0397",
+    "invoice_date": "2026-03-24",
+    "services": [
+      "Physiotherapy",
+      "Imaging",
+      "Consultation",
+      "Surgery"
+    ],
+    "total_amount": 41336.32,
+    "insurance_covered": 7623.06,
+    "patient_due": 33713.26,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8913-gM49"
+  },
+  {
+    "id": "d865d10a-c9d0-4221-b51c-3fbca6a12967",
+    "patient_id": "P0065",
+    "invoice_date": "2026-04-02",
+    "services": [
+      "Consultation",
+      "Emergency Care",
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 8123.14,
+    "insurance_covered": 431.11,
+    "patient_due": 7692.03,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5574-MS32"
+  },
+  {
+    "id": "f5a3105f-4b59-48f0-a05a-ac3247a90fda",
+    "patient_id": "P0281",
+    "invoice_date": "2026-03-18",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 29307.47,
+    "insurance_covered": 12851.3,
+    "patient_due": 16456.17,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-2036-yT22"
+  },
+  {
+    "id": "2f45f419-361a-47ea-907f-018d1c32e99c",
+    "patient_id": "P0234",
+    "invoice_date": "2026-03-07",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Physiotherapy"
+    ],
+    "total_amount": 5909.54,
+    "insurance_covered": 2472.22,
+    "patient_due": 3437.32,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5010-Lu82"
+  },
+  {
+    "id": "9b4dea4b-a691-4c4e-98a3-ec8b982ff3ff",
+    "patient_id": "P0360",
+    "invoice_date": "2026-02-20",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 28582.52,
+    "insurance_covered": 18597.48,
+    "patient_due": 9985.04,
+    "status": "Partially Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7392-rH37"
+  },
+  {
+    "id": "3e1d5fcd-d6e0-4257-b292-5231891822bc",
+    "patient_id": "P0031",
+    "invoice_date": "2026-01-25",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Consultation",
+      "Surgery"
+    ],
+    "total_amount": 21002.78,
+    "insurance_covered": 6017.66,
+    "patient_due": 14985.12,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-4553-YF71"
+  },
+  {
+    "id": "a93b418c-5b41-4aa4-94d9-55e75a6ff68b",
+    "patient_id": "P0424",
+    "invoice_date": "2026-03-11",
+    "services": [
+      "Imaging",
+      "Emergency Care",
+      "Lab Tests"
+    ],
+    "total_amount": 33451.12,
+    "insurance_covered": 20599.24,
+    "patient_due": 12851.88,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-9697-hR85"
+  },
+  {
+    "id": "1dd47267-7785-4226-a000-78a528f07f1b",
+    "patient_id": "P0144",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 13886.21,
+    "insurance_covered": 247.74,
+    "patient_due": 13638.47,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6458-Ne51"
+  },
+  {
+    "id": "3c2f1586-7e32-4070-9bbc-7ed4858bbf19",
+    "patient_id": "P0374",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 47311.68,
+    "insurance_covered": 32160.48,
+    "patient_due": 15151.2,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-0876-yS40"
+  },
+  {
+    "id": "acce3ec8-07c3-4f9f-b217-d12de342b05a",
+    "patient_id": "P0222",
+    "invoice_date": "2026-04-18",
+    "services": [
+      "Surgery",
+      "ICU Stay"
+    ],
+    "total_amount": 10454.66,
+    "insurance_covered": 5322.46,
+    "patient_due": 5132.2,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-2750-ZT49"
+  },
+  {
+    "id": "a9365df9-7c77-4abb-9cfa-c424d3ce59a4",
+    "patient_id": "P0139",
+    "invoice_date": "2026-03-24",
+    "services": [
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 29949.9,
+    "insurance_covered": 3396.01,
+    "patient_due": 26553.89,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8465-jn85"
+  },
+  {
+    "id": "33827224-1445-4676-aac0-d110c74f8b6e",
+    "patient_id": "P0283",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 9987.03,
+    "insurance_covered": 8599.19,
+    "patient_due": 1387.84,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-5285-vF85"
+  },
+  {
+    "id": "be0efaec-984d-496e-973e-51f6449e184b",
+    "patient_id": "P0238",
+    "invoice_date": "2026-01-30",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 25646.54,
+    "insurance_covered": 4418.85,
+    "patient_due": 21227.69,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-4135-Rh08"
+  },
+  {
+    "id": "1401f7db-123c-428b-a64a-3a2b11fa05ef",
+    "patient_id": "P0335",
+    "invoice_date": "2026-04-11",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 39979.95,
+    "insurance_covered": 16932.15,
+    "patient_due": 23047.8,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7581-ty98"
+  },
+  {
+    "id": "63d01d61-51f4-4819-838d-41a756d992da",
+    "patient_id": "P0039",
+    "invoice_date": "2026-03-11",
+    "services": [
+      "ICU Stay"
+    ],
+    "total_amount": 32101.4,
+    "insurance_covered": 8595.19,
+    "patient_due": 23506.21,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-8243-sa85"
+  },
+  {
+    "id": "733db570-bb0b-4bda-b31c-306a593f0d5d",
+    "patient_id": "P0038",
+    "invoice_date": "2026-02-11",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 3366.25,
+    "insurance_covered": 499.72,
+    "patient_due": 2866.53,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-0052-xs51"
+  },
+  {
+    "id": "6b3166a5-44d2-426c-9669-1f496f54f03f",
+    "patient_id": "P0177",
+    "invoice_date": "2026-03-19",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Consultation"
+    ],
+    "total_amount": 48665.33,
+    "insurance_covered": 27312.42,
+    "patient_due": 21352.91,
+    "status": "Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-6294-Dh51"
+  },
+  {
+    "id": "13046f98-fa3c-4e4a-8d44-dd3f0b04e052",
+    "patient_id": "P0254",
+    "invoice_date": "2026-02-14",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 41638.72,
+    "insurance_covered": 806.44,
+    "patient_due": 40832.28,
+    "status": "Partially Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-0976-Ra75"
+  },
+  {
+    "id": "ea0627cf-c376-40c3-b12f-80c9e36d1b71",
+    "patient_id": "P0435",
+    "invoice_date": "2026-03-31",
+    "services": [
+      "Medication",
+      "Lab Tests"
+    ],
+    "total_amount": 38390.39,
+    "insurance_covered": 16755.75,
+    "patient_due": 21634.64,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-0615-tp73"
+  },
+  {
+    "id": "cc13105f-d4ab-4385-a6fc-e94232cbf159",
+    "patient_id": "P0179",
+    "invoice_date": "2026-02-27",
+    "services": [
+      "Physiotherapy",
+      "Medication"
+    ],
+    "total_amount": 33432.74,
+    "insurance_covered": 10778.2,
+    "patient_due": 22654.54,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-3740-JB65"
+  },
+  {
+    "id": "f0a1f494-7072-4fda-ab4d-f791956947d9",
+    "patient_id": "P0071",
+    "invoice_date": "2026-03-10",
+    "services": [
+      "Consultation"
+    ],
+    "total_amount": 31233.01,
+    "insurance_covered": 1001.26,
+    "patient_due": 30231.75,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-7194-Jh82"
+  },
+  {
+    "id": "90a98ebd-a344-487b-90cf-c313df4053ee",
+    "patient_id": "P0392",
+    "invoice_date": "2026-03-28",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 2756.64,
+    "insurance_covered": 1981.89,
+    "patient_due": 774.75,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-5960-aH27"
+  },
+  {
+    "id": "08d7133c-5d03-4501-8423-29a988e93a96",
+    "patient_id": "P0466",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Physiotherapy",
+      "Imaging"
+    ],
+    "total_amount": 6661.03,
+    "insurance_covered": 83.83,
+    "patient_due": 6577.2,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7184-ue33"
+  },
+  {
+    "id": "68cf1216-c90a-48f5-89e1-c1184fb53f77",
+    "patient_id": "P0380",
+    "invoice_date": "2026-04-11",
+    "services": [
+      "Surgery"
+    ],
+    "total_amount": 45666.6,
+    "insurance_covered": 10913.34,
+    "patient_due": 34753.26,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9121-qy70"
+  },
+  {
+    "id": "b0f13df8-6d24-4b4b-8064-35cdad766abc",
+    "patient_id": "P0009",
+    "invoice_date": "2026-03-10",
+    "services": [
+      "Emergency Care",
+      "Imaging",
+      "Surgery"
+    ],
+    "total_amount": 29327.92,
+    "insurance_covered": 22143.32,
+    "patient_due": 7184.6,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7009-Gf31"
+  },
+  {
+    "id": "677ec1b7-dac8-4c72-8e04-5e0305cb6580",
+    "patient_id": "P0311",
+    "invoice_date": "2026-02-14",
+    "services": [
+      "ICU Stay",
+      "Surgery"
+    ],
+    "total_amount": 37422.4,
+    "insurance_covered": 1570.43,
+    "patient_due": 35851.97,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7460-BN82"
+  },
+  {
+    "id": "8e70714c-6988-430a-9cc2-0f239842c9a3",
+    "patient_id": "P0244",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Surgery",
+      "Physiotherapy",
+      "Consultation"
+    ],
+    "total_amount": 28266.96,
+    "insurance_covered": 13783.48,
+    "patient_due": 14483.48,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5629-la97"
+  },
+  {
+    "id": "45645b9b-5f6b-4067-83a4-ef343320f41e",
+    "patient_id": "P0497",
+    "invoice_date": "2026-03-15",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 17828.97,
+    "insurance_covered": 12091.73,
+    "patient_due": 5737.24,
+    "status": "Denied",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-6508-uh41"
+  },
+  {
+    "id": "689929e5-1c58-420d-b7f7-b2cbf9a4aa5f",
+    "patient_id": "P0346",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Lab Tests",
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 48218.28,
+    "insurance_covered": 6387.38,
+    "patient_due": 41830.9,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-5598-tx09"
+  },
+  {
+    "id": "8735d51f-da35-4d82-999e-f71b72b2b6d3",
+    "patient_id": "P0308",
+    "invoice_date": "2026-02-15",
+    "services": [
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 7688.59,
+    "insurance_covered": 5084.18,
+    "patient_due": 2604.41,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-6006-Hy76"
+  },
+  {
+    "id": "1b282cd8-53d6-4cab-9bbf-3083f51aa79a",
+    "patient_id": "P0243",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 22993.61,
+    "insurance_covered": 16456.46,
+    "patient_due": 6537.15,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-9514-ga98"
+  },
+  {
+    "id": "773b774c-d2fa-465e-a6a9-90a2f50c3bbb",
+    "patient_id": "P0190",
+    "invoice_date": "2026-02-05",
+    "services": [
+      "Consultation",
+      "Physiotherapy",
+      "ICU Stay",
+      "Emergency Care"
+    ],
+    "total_amount": 7483.34,
+    "insurance_covered": 268.44,
+    "patient_due": 7214.9,
+    "status": "Pending",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8024-Zi15"
+  },
+  {
+    "id": "cf9b2fe1-3936-40ef-a669-6b97915f872a",
+    "patient_id": "P0339",
+    "invoice_date": "2026-03-17",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 35047.74,
+    "insurance_covered": 31376.14,
+    "patient_due": 3671.6,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-2729-gp23"
+  },
+  {
+    "id": "f1c4c849-f96c-4011-9560-a29efcc804d8",
+    "patient_id": "P0352",
+    "invoice_date": "2026-03-03",
+    "services": [
+      "ICU Stay",
+      "Emergency Care"
+    ],
+    "total_amount": 5192.51,
+    "insurance_covered": 4039.27,
+    "patient_due": 1153.24,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-8829-hx73"
+  },
+  {
+    "id": "8cb57612-b31a-4c6c-8de9-77203da9ed4f",
+    "patient_id": "P0415",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Physiotherapy",
+      "Surgery",
+      "Emergency Care"
+    ],
+    "total_amount": 19571.84,
+    "insurance_covered": 295.74,
+    "patient_due": 19276.1,
+    "status": "In Review",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3204-De86"
+  },
+  {
+    "id": "498c78d3-ce22-413c-ba39-f1fa581191fe",
+    "patient_id": "P0181",
+    "invoice_date": "2026-02-19",
+    "services": [
+      "Imaging",
+      "Consultation",
+      "Emergency Care"
+    ],
+    "total_amount": 25746.08,
+    "insurance_covered": 6461.46,
+    "patient_due": 19284.62,
+    "status": "Pending",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-0055-cF89"
+  },
+  {
+    "id": "867a1c4e-daf9-4ede-880b-6c505e73957a",
+    "patient_id": "P0156",
+    "invoice_date": "2026-03-29",
+    "services": [
+      "Emergency Care",
+      "ICU Stay",
+      "Lab Tests"
+    ],
+    "total_amount": 34823.46,
+    "insurance_covered": 9020.93,
+    "patient_due": 25802.53,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-6228-FB83"
+  },
+  {
+    "id": "690aad55-c955-495a-9774-9cc815473923",
+    "patient_id": "P0399",
+    "invoice_date": "2026-04-19",
+    "services": [
+      "Medication"
+    ],
+    "total_amount": 24344.16,
+    "insurance_covered": 4394.33,
+    "patient_due": 19949.83,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-4634-Hh75"
+  },
+  {
+    "id": "424882bc-5ec3-4f96-9622-8f442249dea0",
+    "patient_id": "P0403",
+    "invoice_date": "2026-04-09",
+    "services": [
+      "Consultation",
+      "Medication"
+    ],
+    "total_amount": 41491.04,
+    "insurance_covered": 34557.4,
+    "patient_due": 6933.64,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-9129-aK62"
+  },
+  {
+    "id": "c02b3aff-7c05-4898-a7c6-d19d8e086d27",
+    "patient_id": "P0342",
+    "invoice_date": "2026-03-08",
+    "services": [
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 20465.12,
+    "insurance_covered": 8267.75,
+    "patient_due": 12197.37,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-3373-Bo36"
+  },
+  {
+    "id": "864447fb-2ced-4fd6-a969-d5a7486746c6",
+    "patient_id": "P0430",
+    "invoice_date": "2026-04-12",
+    "services": [
+      "ICU Stay",
+      "Medication",
+      "Consultation",
+      "Surgery"
+    ],
+    "total_amount": 49142.84,
+    "insurance_covered": 6285.56,
+    "patient_due": 42857.28,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-7748-Hh52"
+  },
+  {
+    "id": "cfdf31ab-28f3-4c78-a3d3-71455246c264",
+    "patient_id": "P0398",
+    "invoice_date": "2026-02-28",
+    "services": [
+      "Consultation",
+      "Emergency Care"
+    ],
+    "total_amount": 40526.67,
+    "insurance_covered": 20690.92,
+    "patient_due": 19835.75,
+    "status": "Paid",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-2972-qL27"
+  },
+  {
+    "id": "7668f1e4-d8fc-4a54-9cbd-a23f162f6f6c",
+    "patient_id": "P0171",
+    "invoice_date": "2026-04-12",
+    "services": [
+      "Emergency Care",
+      "Consultation",
+      "Lab Tests"
+    ],
+    "total_amount": 44096.35,
+    "insurance_covered": 11605.53,
+    "patient_due": 32490.82,
+    "status": "Pending",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-5086-rs91"
+  },
+  {
+    "id": "09390265-01f3-4bb2-9dc8-7f88f836b8a4",
+    "patient_id": "P0450",
+    "invoice_date": "2026-03-30",
+    "services": [
+      "Medication",
+      "Imaging",
+      "Emergency Care"
+    ],
+    "total_amount": 15159.82,
+    "insurance_covered": 4445.43,
+    "patient_due": 10714.39,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-4913-MS32"
+  },
+  {
+    "id": "ba4fed35-fae5-4cda-9eda-c1ffc79ca992",
+    "patient_id": "P0003",
+    "invoice_date": "2026-03-06",
+    "services": [
+      "Consultation",
+      "Medication",
+      "Physiotherapy",
+      "Emergency Care"
+    ],
+    "total_amount": 1323.24,
+    "insurance_covered": 202.33,
+    "patient_due": 1120.91,
+    "status": "Pending",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-1289-xh69"
+  },
+  {
+    "id": "a548da70-922b-449a-ac5c-1db8722d2285",
+    "patient_id": "P0401",
+    "invoice_date": "2026-02-06",
+    "services": [
+      "Surgery",
+      "Physiotherapy",
+      "Imaging",
+      "ICU Stay"
+    ],
+    "total_amount": 49732.04,
+    "insurance_covered": 11142.65,
+    "patient_due": 38589.39,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-7356-NX78"
+  },
+  {
+    "id": "f3a273bc-4875-4484-b701-c65a6eb17f16",
+    "patient_id": "P0337",
+    "invoice_date": "2026-03-20",
+    "services": [
+      "Surgery",
+      "Imaging",
+      "Medication",
+      "ICU Stay"
+    ],
+    "total_amount": 1485.9,
+    "insurance_covered": 372.49,
+    "patient_due": 1113.41,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-2873-lp81"
+  },
+  {
+    "id": "43a10c5f-e7c6-41e4-a6f6-6818f0cc6fc0",
+    "patient_id": "P0064",
+    "invoice_date": "2026-01-24",
+    "services": [
+      "Physiotherapy",
+      "Surgery"
+    ],
+    "total_amount": 20715.31,
+    "insurance_covered": 10212.82,
+    "patient_due": 10502.49,
+    "status": "Partially Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1126-Gk58"
+  },
+  {
+    "id": "cc1c929c-eb8f-4182-93a3-f11febee931a",
+    "patient_id": "P0329",
+    "invoice_date": "2026-04-17",
+    "services": [
+      "Lab Tests",
+      "ICU Stay"
+    ],
+    "total_amount": 3894.02,
+    "insurance_covered": 2770.15,
+    "patient_due": 1123.87,
+    "status": "In Review",
+    "insurance_provider": "Medicaid",
+    "claim_number": "CLM-4752-Df64"
+  },
+  {
+    "id": "42473192-80af-492e-8692-1125d81a2132",
+    "patient_id": "P0152",
+    "invoice_date": "2026-03-02",
+    "services": [
+      "Medication",
+      "Emergency Care",
+      "Surgery",
+      "Physiotherapy"
+    ],
+    "total_amount": 41362.31,
+    "insurance_covered": 7935.13,
+    "patient_due": 33427.18,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-8395-mv92"
+  },
+  {
+    "id": "5941598a-9ff8-454b-912d-f3c184eed7aa",
+    "patient_id": "P0187",
+    "invoice_date": "2026-02-09",
+    "services": [
+      "Medication",
+      "Lab Tests",
+      "Imaging",
+      "Emergency Care"
+    ],
+    "total_amount": 40021.7,
+    "insurance_covered": 13018.43,
+    "patient_due": 27003.27,
+    "status": "Paid",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-7953-pg88"
+  },
+  {
+    "id": "18af4ebf-32f1-4c66-931b-af2930e58695",
+    "patient_id": "P0274",
+    "invoice_date": "2026-03-09",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 21443.95,
+    "insurance_covered": 18071.88,
+    "patient_due": 3372.07,
+    "status": "In Review",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-1162-tA38"
+  },
+  {
+    "id": "0ae27275-7560-4531-a915-21dad0f30883",
+    "patient_id": "P0270",
+    "invoice_date": "2026-01-21",
+    "services": [
+      "Emergency Care"
+    ],
+    "total_amount": 44649.27,
+    "insurance_covered": 15073.58,
+    "patient_due": 29575.69,
+    "status": "In Review",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-3331-DO24"
+  },
+  {
+    "id": "ad71b36a-16ec-4d10-9d11-2e8ae6d238ee",
+    "patient_id": "P0154",
+    "invoice_date": "2026-03-04",
+    "services": [
+      "Physiotherapy",
+      "ICU Stay"
+    ],
+    "total_amount": 24661.46,
+    "insurance_covered": 6359.49,
+    "patient_due": 18301.97,
+    "status": "Paid",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-5164-ND06"
+  },
+  {
+    "id": "c1339dac-f5b5-4351-b0cd-c25c6a559a73",
+    "patient_id": "P0185",
+    "invoice_date": "2026-02-06",
+    "services": [
+      "Consultation",
+      "Emergency Care",
+      "Physiotherapy"
+    ],
+    "total_amount": 26014.0,
+    "insurance_covered": 15965.24,
+    "patient_due": 10048.76,
+    "status": "Paid",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-4848-ix01"
+  },
+  {
+    "id": "eac976b6-4ba5-41e8-a08d-fa9ae8a175c5",
+    "patient_id": "P0206",
+    "invoice_date": "2026-02-24",
+    "services": [
+      "Physiotherapy"
+    ],
+    "total_amount": 5087.05,
+    "insurance_covered": 4211.35,
+    "patient_due": 875.7,
+    "status": "Pending",
+    "insurance_provider": "BlueCross",
+    "claim_number": "CLM-1815-MS20"
+  },
+  {
+    "id": "0f269d0a-1fcf-46a6-8d61-71e5cce49eab",
+    "patient_id": "P0441",
+    "invoice_date": "2026-01-23",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 36084.26,
+    "insurance_covered": 3142.12,
+    "patient_due": 32942.14,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-3297-yh12"
+  },
+  {
+    "id": "e25aaabc-7eb8-453b-ad66-b11c5e2a5482",
+    "patient_id": "P0499",
+    "invoice_date": "2026-03-05",
+    "services": [
+      "Imaging",
+      "ICU Stay",
+      "Consultation",
+      "Emergency Care"
+    ],
+    "total_amount": 43514.96,
+    "insurance_covered": 29125.2,
+    "patient_due": 14389.76,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-4837-FL77"
+  },
+  {
+    "id": "eab93b57-e46b-421f-9a7f-1734f0b0b588",
+    "patient_id": "P0013",
+    "invoice_date": "2026-02-07",
+    "services": [
+      "Lab Tests"
+    ],
+    "total_amount": 15999.78,
+    "insurance_covered": 7508.53,
+    "patient_due": 8491.25,
+    "status": "Partially Paid",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-6909-Ud82"
+  },
+  {
+    "id": "bf8065cf-752c-4655-89c5-c65391d4711a",
+    "patient_id": "P0123",
+    "invoice_date": "2026-04-02",
+    "services": [
+      "Imaging"
+    ],
+    "total_amount": 43076.47,
+    "insurance_covered": 37533.09,
+    "patient_due": 5543.38,
+    "status": "Denied",
+    "insurance_provider": "Medicare",
+    "claim_number": "CLM-3237-WK06"
+  },
+  {
+    "id": "cab8ec2d-4471-428c-8779-93ca3374217f",
+    "patient_id": "P0432",
+    "invoice_date": "2026-03-19",
+    "services": [
+      "Emergency Care",
+      "Physiotherapy",
+      "ICU Stay",
+      "Imaging"
+    ],
+    "total_amount": 14413.33,
+    "insurance_covered": 8439.04,
+    "patient_due": 5974.29,
+    "status": "In Review",
+    "insurance_provider": "Aetna",
+    "claim_number": "CLM-4793-ko08"
+  },
+  {
+    "id": "e595d6c6-7f30-4852-951b-b6b91dbe6d63",
+    "patient_id": "P0208",
+    "invoice_date": "2026-01-24",
+    "services": [
+      "ICU Stay",
+      "Imaging",
+      "Lab Tests"
+    ],
+    "total_amount": 43082.22,
+    "insurance_covered": 38315.18,
+    "patient_due": 4767.04,
+    "status": "Denied",
+    "insurance_provider": "UnitedHealth",
+    "claim_number": "CLM-8215-fx81"
+  }
+]

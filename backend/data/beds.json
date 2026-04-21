@@ -1,0 +1,1370 @@
+[
+  {
+    "bed_id": "B001",
+    "ward": "Maternity",
+    "floor": 4,
+    "room": "R143",
+    "status": "Occupied",
+    "patient_id": "P0147",
+    "equipment": [
+      "Oxygen",
+      "Defibrillator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B002",
+    "ward": "General",
+    "floor": 1,
+    "room": "R267",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Ventilator",
+      "Defibrillator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B003",
+    "ward": "Surgical",
+    "floor": 3,
+    "room": "R173",
+    "status": "Occupied",
+    "patient_id": "P0342",
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B004",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R443",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B005",
+    "ward": "General",
+    "floor": 4,
+    "room": "R340",
+    "status": "Occupied",
+    "patient_id": "P0437",
+    "equipment": [
+      "IV Pump",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B006",
+    "ward": "ICU",
+    "floor": 5,
+    "room": "R342",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B007",
+    "ward": "Pediatric",
+    "floor": 6,
+    "room": "R332",
+    "status": "Occupied",
+    "patient_id": "P0389",
+    "equipment": [
+      "Defibrillator",
+      "Ventilator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B008",
+    "ward": "Surgical",
+    "floor": 1,
+    "room": "R398",
+    "status": "Occupied",
+    "patient_id": "P0280",
+    "equipment": [
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B009",
+    "ward": "Maternity",
+    "floor": 1,
+    "room": "R375",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B010",
+    "ward": "Maternity",
+    "floor": 5,
+    "room": "R623",
+    "status": "Occupied",
+    "patient_id": "P0148",
+    "equipment": []
+  },
+  {
+    "bed_id": "B011",
+    "ward": "Emergency",
+    "floor": 2,
+    "room": "R641",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B012",
+    "ward": "Pediatric",
+    "floor": 2,
+    "room": "R349",
+    "status": "Occupied",
+    "patient_id": "P0380",
+    "equipment": [
+      "Ventilator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B013",
+    "ward": "General",
+    "floor": 5,
+    "room": "R573",
+    "status": "Occupied",
+    "patient_id": "P0395",
+    "equipment": [
+      "Defibrillator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B014",
+    "ward": "Pediatric",
+    "floor": 2,
+    "room": "R459",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B015",
+    "ward": "Oncology",
+    "floor": 4,
+    "room": "R526",
+    "status": "Occupied",
+    "patient_id": "P0049",
+    "equipment": [
+      "Ventilator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B016",
+    "ward": "Surgical",
+    "floor": 6,
+    "room": "R489",
+    "status": "Occupied",
+    "patient_id": "P0290",
+    "equipment": [
+      "Ventilator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B017",
+    "ward": "ICU",
+    "floor": 2,
+    "room": "R218",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B018",
+    "ward": "General",
+    "floor": 6,
+    "room": "R525",
+    "status": "Occupied",
+    "patient_id": "P0163",
+    "equipment": [
+      "IV Pump",
+      "Oxygen",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B019",
+    "ward": "Emergency",
+    "floor": 1,
+    "room": "R608",
+    "status": "Occupied",
+    "patient_id": "P0427",
+    "equipment": [
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B020",
+    "ward": "Surgical",
+    "floor": 4,
+    "room": "R327",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B021",
+    "ward": "Surgical",
+    "floor": 6,
+    "room": "R399",
+    "status": "Occupied",
+    "patient_id": "P0465",
+    "equipment": [
+      "IV Pump",
+      "Oxygen",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B022",
+    "ward": "Surgical",
+    "floor": 6,
+    "room": "R428",
+    "status": "Occupied",
+    "patient_id": "P0082",
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B023",
+    "ward": "Emergency",
+    "floor": 1,
+    "room": "R316",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B024",
+    "ward": "Surgical",
+    "floor": 1,
+    "room": "R253",
+    "status": "Occupied",
+    "patient_id": "P0487",
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B025",
+    "ward": "Surgical",
+    "floor": 3,
+    "room": "R474",
+    "status": "Occupied",
+    "patient_id": "P0328",
+    "equipment": [
+      "Monitor",
+      "Oxygen",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B026",
+    "ward": "Oncology",
+    "floor": 2,
+    "room": "R126",
+    "status": "Occupied",
+    "patient_id": "P0483",
+    "equipment": []
+  },
+  {
+    "bed_id": "B027",
+    "ward": "Emergency",
+    "floor": 1,
+    "room": "R182",
+    "status": "Occupied",
+    "patient_id": "P0305",
+    "equipment": [
+      "Monitor",
+      "Ventilator",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B028",
+    "ward": "Pediatric",
+    "floor": 6,
+    "room": "R303",
+    "status": "Occupied",
+    "patient_id": "P0324",
+    "equipment": [
+      "IV Pump",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B029",
+    "ward": "Emergency",
+    "floor": 1,
+    "room": "R358",
+    "status": "Occupied",
+    "patient_id": "P0033",
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B030",
+    "ward": "ICU",
+    "floor": 5,
+    "room": "R481",
+    "status": "Occupied",
+    "patient_id": "P0258",
+    "equipment": []
+  },
+  {
+    "bed_id": "B031",
+    "ward": "Oncology",
+    "floor": 5,
+    "room": "R523",
+    "status": "Occupied",
+    "patient_id": "P0126",
+    "equipment": [
+      "Defibrillator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B032",
+    "ward": "Pediatric",
+    "floor": 5,
+    "room": "R633",
+    "status": "Occupied",
+    "patient_id": "P0058",
+    "equipment": [
+      "Defibrillator",
+      "IV Pump",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B033",
+    "ward": "Pediatric",
+    "floor": 1,
+    "room": "R520",
+    "status": "Occupied",
+    "patient_id": "P0162",
+    "equipment": [
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B034",
+    "ward": "Oncology",
+    "floor": 1,
+    "room": "R603",
+    "status": "Occupied",
+    "patient_id": "P0460",
+    "equipment": []
+  },
+  {
+    "bed_id": "B035",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R567",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Ventilator",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B036",
+    "ward": "General",
+    "floor": 4,
+    "room": "R119",
+    "status": "Occupied",
+    "patient_id": "P0159",
+    "equipment": [
+      "Defibrillator",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B037",
+    "ward": "Pediatric",
+    "floor": 4,
+    "room": "R680",
+    "status": "Occupied",
+    "patient_id": "P0250",
+    "equipment": [
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B038",
+    "ward": "Emergency",
+    "floor": 5,
+    "room": "R667",
+    "status": "Occupied",
+    "patient_id": "P0176",
+    "equipment": [
+      "Oxygen",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B039",
+    "ward": "General",
+    "floor": 2,
+    "room": "R577",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B040",
+    "ward": "Surgical",
+    "floor": 2,
+    "room": "R469",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B041",
+    "ward": "ICU",
+    "floor": 3,
+    "room": "R526",
+    "status": "Occupied",
+    "patient_id": "P0306",
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B042",
+    "ward": "Oncology",
+    "floor": 3,
+    "room": "R282",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B043",
+    "ward": "Emergency",
+    "floor": 4,
+    "room": "R627",
+    "status": "Occupied",
+    "patient_id": "P0229",
+    "equipment": [
+      "IV Pump",
+      "Monitor",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B044",
+    "ward": "Emergency",
+    "floor": 6,
+    "room": "R149",
+    "status": "Occupied",
+    "patient_id": "P0450",
+    "equipment": [
+      "Defibrillator",
+      "Monitor",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B045",
+    "ward": "Oncology",
+    "floor": 6,
+    "room": "R373",
+    "status": "Occupied",
+    "patient_id": "P0249",
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B046",
+    "ward": "General",
+    "floor": 4,
+    "room": "R200",
+    "status": "Occupied",
+    "patient_id": "P0333",
+    "equipment": []
+  },
+  {
+    "bed_id": "B047",
+    "ward": "General",
+    "floor": 2,
+    "room": "R222",
+    "status": "Occupied",
+    "patient_id": "P0345",
+    "equipment": [
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B048",
+    "ward": "Oncology",
+    "floor": 5,
+    "room": "R100",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B049",
+    "ward": "Maternity",
+    "floor": 2,
+    "room": "R434",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Monitor",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B050",
+    "ward": "Pediatric",
+    "floor": 6,
+    "room": "R519",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump",
+      "Defibrillator",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B051",
+    "ward": "General",
+    "floor": 2,
+    "room": "R578",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Monitor",
+      "IV Pump",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B052",
+    "ward": "ICU",
+    "floor": 5,
+    "room": "R357",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B053",
+    "ward": "Maternity",
+    "floor": 6,
+    "room": "R595",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B054",
+    "ward": "ICU",
+    "floor": 6,
+    "room": "R124",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Ventilator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B055",
+    "ward": "Oncology",
+    "floor": 1,
+    "room": "R107",
+    "status": "Occupied",
+    "patient_id": "P0261",
+    "equipment": [
+      "Ventilator",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B056",
+    "ward": "Emergency",
+    "floor": 2,
+    "room": "R360",
+    "status": "Occupied",
+    "patient_id": "P0220",
+    "equipment": []
+  },
+  {
+    "bed_id": "B057",
+    "ward": "Emergency",
+    "floor": 4,
+    "room": "R492",
+    "status": "Occupied",
+    "patient_id": "P0199",
+    "equipment": []
+  },
+  {
+    "bed_id": "B058",
+    "ward": "Oncology",
+    "floor": 3,
+    "room": "R121",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator",
+      "IV Pump",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B059",
+    "ward": "Emergency",
+    "floor": 6,
+    "room": "R450",
+    "status": "Occupied",
+    "patient_id": "P0073",
+    "equipment": [
+      "Defibrillator",
+      "Monitor",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B060",
+    "ward": "Maternity",
+    "floor": 5,
+    "room": "R668",
+    "status": "Occupied",
+    "patient_id": "P0185",
+    "equipment": [
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B061",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R350",
+    "status": "Occupied",
+    "patient_id": "P0223",
+    "equipment": []
+  },
+  {
+    "bed_id": "B062",
+    "ward": "Oncology",
+    "floor": 1,
+    "room": "R219",
+    "status": "Occupied",
+    "patient_id": "P0290",
+    "equipment": [
+      "IV Pump",
+      "Defibrillator",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B063",
+    "ward": "ICU",
+    "floor": 4,
+    "room": "R544",
+    "status": "Occupied",
+    "patient_id": "P0058",
+    "equipment": [
+      "Monitor",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B064",
+    "ward": "ICU",
+    "floor": 4,
+    "room": "R503",
+    "status": "Occupied",
+    "patient_id": "P0287",
+    "equipment": [
+      "Defibrillator",
+      "Monitor",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B065",
+    "ward": "General",
+    "floor": 3,
+    "room": "R679",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B066",
+    "ward": "Oncology",
+    "floor": 2,
+    "room": "R333",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B067",
+    "ward": "Emergency",
+    "floor": 5,
+    "room": "R358",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B068",
+    "ward": "Emergency",
+    "floor": 3,
+    "room": "R658",
+    "status": "Occupied",
+    "patient_id": "P0345",
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B069",
+    "ward": "Pediatric",
+    "floor": 2,
+    "room": "R151",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B070",
+    "ward": "Emergency",
+    "floor": 2,
+    "room": "R273",
+    "status": "Occupied",
+    "patient_id": "P0341",
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B071",
+    "ward": "Maternity",
+    "floor": 5,
+    "room": "R345",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Ventilator",
+      "Monitor",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B072",
+    "ward": "Maternity",
+    "floor": 2,
+    "room": "R231",
+    "status": "Occupied",
+    "patient_id": "P0003",
+    "equipment": [
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B073",
+    "ward": "Oncology",
+    "floor": 2,
+    "room": "R688",
+    "status": "Occupied",
+    "patient_id": "P0061",
+    "equipment": []
+  },
+  {
+    "bed_id": "B074",
+    "ward": "Maternity",
+    "floor": 6,
+    "room": "R315",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator",
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B075",
+    "ward": "General",
+    "floor": 5,
+    "room": "R367",
+    "status": "Occupied",
+    "patient_id": "P0055",
+    "equipment": [
+      "Oxygen",
+      "Defibrillator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B076",
+    "ward": "Emergency",
+    "floor": 5,
+    "room": "R634",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B077",
+    "ward": "Maternity",
+    "floor": 5,
+    "room": "R631",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B078",
+    "ward": "Pediatric",
+    "floor": 6,
+    "room": "R323",
+    "status": "Occupied",
+    "patient_id": "P0427",
+    "equipment": []
+  },
+  {
+    "bed_id": "B079",
+    "ward": "General",
+    "floor": 3,
+    "room": "R365",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B080",
+    "ward": "General",
+    "floor": 3,
+    "room": "R632",
+    "status": "Occupied",
+    "patient_id": "P0250",
+    "equipment": [
+      "Defibrillator",
+      "IV Pump",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B081",
+    "ward": "General",
+    "floor": 2,
+    "room": "R131",
+    "status": "Occupied",
+    "patient_id": "P0056",
+    "equipment": [
+      "Monitor",
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B082",
+    "ward": "Surgical",
+    "floor": 5,
+    "room": "R453",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Monitor",
+      "IV Pump",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B083",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R529",
+    "status": "Occupied",
+    "patient_id": "P0242",
+    "equipment": [
+      "Oxygen",
+      "Defibrillator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B084",
+    "ward": "Pediatric",
+    "floor": 6,
+    "room": "R140",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Monitor",
+      "IV Pump",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B085",
+    "ward": "ICU",
+    "floor": 3,
+    "room": "R664",
+    "status": "Occupied",
+    "patient_id": "P0444",
+    "equipment": [
+      "Monitor",
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B086",
+    "ward": "Emergency",
+    "floor": 3,
+    "room": "R681",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": []
+  },
+  {
+    "bed_id": "B087",
+    "ward": "Maternity",
+    "floor": 6,
+    "room": "R281",
+    "status": "Occupied",
+    "patient_id": "P0450",
+    "equipment": []
+  },
+  {
+    "bed_id": "B088",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R678",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator",
+      "IV Pump",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B089",
+    "ward": "Oncology",
+    "floor": 2,
+    "room": "R231",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B090",
+    "ward": "ICU",
+    "floor": 2,
+    "room": "R215",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Monitor",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B091",
+    "ward": "Oncology",
+    "floor": 4,
+    "room": "R669",
+    "status": "Occupied",
+    "patient_id": "P0056",
+    "equipment": [
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B092",
+    "ward": "General",
+    "floor": 3,
+    "room": "R133",
+    "status": "Occupied",
+    "patient_id": "P0439",
+    "equipment": []
+  },
+  {
+    "bed_id": "B093",
+    "ward": "ICU",
+    "floor": 6,
+    "room": "R481",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Oxygen",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B094",
+    "ward": "Oncology",
+    "floor": 4,
+    "room": "R312",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Monitor",
+      "Oxygen",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B095",
+    "ward": "Maternity",
+    "floor": 2,
+    "room": "R151",
+    "status": "Occupied",
+    "patient_id": "P0220",
+    "equipment": [
+      "Oxygen",
+      "Monitor",
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B096",
+    "ward": "General",
+    "floor": 2,
+    "room": "R423",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B097",
+    "ward": "Oncology",
+    "floor": 6,
+    "room": "R356",
+    "status": "Occupied",
+    "patient_id": "P0184",
+    "equipment": [
+      "Monitor",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B098",
+    "ward": "Surgical",
+    "floor": 2,
+    "room": "R500",
+    "status": "Occupied",
+    "patient_id": "P0039",
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B099",
+    "ward": "ICU",
+    "floor": 2,
+    "room": "R359",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator"
+    ]
+  },
+  {
+    "bed_id": "B100",
+    "ward": "Maternity",
+    "floor": 5,
+    "room": "R422",
+    "status": "Occupied",
+    "patient_id": "P0280",
+    "equipment": []
+  },
+  {
+    "bed_id": "B101",
+    "ward": "Oncology",
+    "floor": 4,
+    "room": "R414",
+    "status": "Occupied",
+    "patient_id": "P0161",
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B102",
+    "ward": "Oncology",
+    "floor": 6,
+    "room": "R135",
+    "status": "Occupied",
+    "patient_id": "P0356",
+    "equipment": [
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B103",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R159",
+    "status": "Reserved",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator",
+      "Ventilator",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B104",
+    "ward": "ICU",
+    "floor": 4,
+    "room": "R411",
+    "status": "Occupied",
+    "patient_id": "P0207",
+    "equipment": [
+      "Monitor",
+      "Oxygen",
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B105",
+    "ward": "ICU",
+    "floor": 1,
+    "room": "R696",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "Defibrillator",
+      "Ventilator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B106",
+    "ward": "General",
+    "floor": 6,
+    "room": "R492",
+    "status": "Available",
+    "patient_id": null,
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B107",
+    "ward": "Emergency",
+    "floor": 4,
+    "room": "R166",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": [
+      "IV Pump",
+      "Ventilator",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B108",
+    "ward": "Oncology",
+    "floor": 4,
+    "room": "R415",
+    "status": "Occupied",
+    "patient_id": "P0452",
+    "equipment": []
+  },
+  {
+    "bed_id": "B109",
+    "ward": "Surgical",
+    "floor": 2,
+    "room": "R605",
+    "status": "Occupied",
+    "patient_id": "P0395",
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B110",
+    "ward": "Oncology",
+    "floor": 1,
+    "room": "R458",
+    "status": "Occupied",
+    "patient_id": "P0451",
+    "equipment": [
+      "IV Pump",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B111",
+    "ward": "Maternity",
+    "floor": 5,
+    "room": "R272",
+    "status": "Occupied",
+    "patient_id": "P0452",
+    "equipment": [
+      "Ventilator"
+    ]
+  },
+  {
+    "bed_id": "B112",
+    "ward": "Emergency",
+    "floor": 4,
+    "room": "R162",
+    "status": "Occupied",
+    "patient_id": "P0405",
+    "equipment": [
+      "Defibrillator",
+      "Oxygen",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B113",
+    "ward": "General",
+    "floor": 6,
+    "room": "R368",
+    "status": "Occupied",
+    "patient_id": "P0082",
+    "equipment": [
+      "Ventilator",
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B114",
+    "ward": "General",
+    "floor": 1,
+    "room": "R663",
+    "status": "Occupied",
+    "patient_id": "P0094",
+    "equipment": [
+      "Ventilator",
+      "Defibrillator",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B115",
+    "ward": "Surgical",
+    "floor": 6,
+    "room": "R274",
+    "status": "Occupied",
+    "patient_id": "P0186",
+    "equipment": [
+      "Oxygen"
+    ]
+  },
+  {
+    "bed_id": "B116",
+    "ward": "Maternity",
+    "floor": 3,
+    "room": "R117",
+    "status": "Occupied",
+    "patient_id": "P0398",
+    "equipment": []
+  },
+  {
+    "bed_id": "B117",
+    "ward": "ICU",
+    "floor": 6,
+    "room": "R556",
+    "status": "Occupied",
+    "patient_id": "P0291",
+    "equipment": []
+  },
+  {
+    "bed_id": "B118",
+    "ward": "Maternity",
+    "floor": 4,
+    "room": "R529",
+    "status": "Occupied",
+    "patient_id": "P0353",
+    "equipment": [
+      "IV Pump"
+    ]
+  },
+  {
+    "bed_id": "B119",
+    "ward": "Maternity",
+    "floor": 6,
+    "room": "R536",
+    "status": "Occupied",
+    "patient_id": "P0159",
+    "equipment": [
+      "Ventilator",
+      "Oxygen",
+      "Monitor"
+    ]
+  },
+  {
+    "bed_id": "B120",
+    "ward": "Emergency",
+    "floor": 4,
+    "room": "R372",
+    "status": "Maintenance",
+    "patient_id": null,
+    "equipment": []
+  }
+]

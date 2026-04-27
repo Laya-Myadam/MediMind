@@ -2,7 +2,8 @@ import { NavLink, useNavigate } from 'react-router-dom'
 import {
   LayoutDashboard, Users, Scan, Stethoscope, AlertTriangle,
   Activity, Pill, FlaskConical, CreditCard, BarChart3,
-  Globe, Brain, LogOut, Heart, ChevronRight,
+  Globe, Brain, LogOut, Heart, ChevronRight, MessageSquare, FileText, HeartHandshake,
+  Shield, Database, Leaf, UserCog,
 } from 'lucide-react'
 import clsx from 'clsx'
 
@@ -19,6 +20,13 @@ const nav = [
   { to: '/analytics', icon: BarChart3, label: 'Analytics' },
   { to: '/population', icon: Globe, label: 'Population Health' },
   { to: '/clinical', icon: Brain, label: 'Clinical AI' },
+  { to: '/chatbot', icon: MessageSquare, label: 'AI Chatbot' },
+  { to: '/documents', icon: FileText, label: 'Doc Summarizer' },
+  { to: '/mental-health', icon: HeartHandshake, label: 'Mental Health' },
+  { to: '/wellness', icon: Leaf, label: 'Wellness Hub' },
+  { to: '/compliance', icon: Shield, label: 'HIPAA Compliance' },
+  { to: '/fhir', icon: Database, label: 'FHIR Viewer' },
+  { to: '/workforce', icon: UserCog, label: 'Workforce Burnout' },
 ]
 
 export default function Sidebar() {
@@ -39,8 +47,8 @@ export default function Sidebar() {
             <Heart className="h-5 w-5 text-slate-900" />
           </div>
           <div>
-            <p className="text-sm font-bold text-slate-100">HealthAI</p>
-            <p className="text-[10px] text-slate-500 uppercase tracking-widest">Dashboard</p>
+            <p className="text-sm font-bold text-slate-100">MediMind</p>
+            <p className="text-[10px] text-slate-500 uppercase tracking-widest">AI Platform</p>
           </div>
         </div>
       </div>

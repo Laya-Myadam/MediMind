@@ -14,6 +14,13 @@ import Billing from './pages/billing/Billing'
 import Analytics from './pages/analytics/Analytics'
 import Population from './pages/population/Population'
 import Clinical from './pages/clinical/Clinical'
+import Chatbot from './pages/chatbot/Chatbot'
+import DocSummarizer from './pages/docsummarizer/DocSummarizer'
+import MentalHealth from './pages/mentalhealth/MentalHealth'
+import Compliance from './pages/compliance/Compliance'
+import FHIRViewer from './pages/fhir/FHIRViewer'
+import Wellness from './pages/wellness/Wellness'
+import WorkforceBurnout from './pages/workforce/WorkforceBurnout'
 
 function RequireAuth({ children }: { children: React.ReactNode }) {
   const token = localStorage.getItem('token')
@@ -46,6 +53,13 @@ export default function App() {
           <Route path="analytics" element={<Analytics />} />
           <Route path="population" element={<Population />} />
           <Route path="clinical" element={<Clinical />} />
+          <Route path="chatbot" element={<Chatbot />} />
+          <Route path="documents" element={<DocSummarizer />} />
+          <Route path="mental-health" element={<MentalHealth />} />
+          <Route path="compliance" element={<Compliance />} />
+          <Route path="fhir" element={<FHIRViewer />} />
+          <Route path="wellness" element={<Wellness />} />
+          <Route path="workforce" element={<WorkforceBurnout />} />
         </Route>
         <Route path="*" element={<Navigate to="/" replace />} />
       </Routes>

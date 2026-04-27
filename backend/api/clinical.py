@@ -1,4 +1,5 @@
-from fastapi import APIRouter
+import io
+from fastapi import APIRouter, UploadFile, File, HTTPException
 from utils import data_loader as dl
 from utils.groq_client import chat
 
@@ -77,6 +78,67 @@ def treatment_plan(payload: dict):
         f"3) Monitoring parameters, 4) Follow-up schedule, 5) Patient education points."
     )
     return {"plan": chat(system, user, max_tokens=600)}
+
+
+@router.post("/extract-text")
+async def extract_text(file: UploadFile = File(...)):
+    filename = file.filename or ""
+    ext = filename.rsplit(".", 1)[-1].lower() if "." in filename else ""
+    raw = await file.read()
+
+    if ext == "txt":
+        try:
+            return {"text": raw.decode("utf-8")}
+        except Exception:
+            return {"text": raw.decode("latin-1")}
+
+    elif ext == "pdf":
+        try:
+            from pypdf import PdfReader
+            reader = PdfReader(io.BytesIO(raw))
+            text = "\n".join(page.extract_text() or "" for page in reader.pages)
+            if not text.strip():
+                raise HTTPException(status_code=422, detail="Could not extract text from PDF. It may be scanned/image-based.")
+            return {"text": text}
+        except HTTPException:
+            raise
+        except Exception as e:
+            raise HTTPException(status_code=422, detail=f"PDF parse error: {str(e)}")
+
+    elif ext in ("docx",):
+        try:
+            from docx import Document
+            doc = Document(io.BytesIO(raw))
+            text = "\n".join(p.text for p in doc.paragraphs if p.text.strip())
+            return {"text": text}
+        except Exception as e:
+            raise HTTPException(status_code=422, detail=f"DOCX parse error: {str(e)}")
+
+    elif ext == "doc":
+        raise HTTPException(status_code=422, detail="Legacy .doc format is not supported. Please save as .docx and re-upload.")
+
+    else:
+        raise HTTPException(status_code=422, detail=f"Unsupported file type: .{ext}. Use PDF, DOCX, or TXT.")
+
+
+@router.post("/summarize-document")
+def summarize_document(payload: dict):
+    content = payload.get("content", "")
+    doc_type = payload.get("doc_type", "medical document")
+    system = "You are a medical document analysis specialist. Extract and structure key clinical information from documents."
+    user = (
+        f"Document Type: {doc_type}\n\nDocument Content:\n{content}\n\n"
+        f"Analyze this document and provide a structured summary with:\n"
+        f"1) Document Overview (2-3 sentences)\n"
+        f"2) Key Findings / Diagnoses\n"
+        f"3) Medications Mentioned\n"
+        f"4) Lab Values / Test Results (if any)\n"
+        f"5) Procedures / Interventions\n"
+        f"6) Follow-up Actions / Recommendations\n"
+        f"7) Critical Alerts (anything requiring immediate attention)\n\n"
+        f"Be concise and use bullet points. Flag any abnormal values or urgent concerns."
+    )
+    return {"summary": chat(system, user, max_tokens=800)}
 
 
 @router.get("/stats")
